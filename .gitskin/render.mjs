@@ -206,8 +206,14 @@ function hero(p) {
   const gap = 3.4;
   const pitch = (w + gap) / 42;
   const markH = 7 * pitch - gap;
-  const frameY = 210;
-  const h = 500;
+  // Headroom above the wordmark. The mark's first row of tiles used to sit at
+  // y=0, so where the SVG is its own block with no padding around it (GitHub's
+  // README, an <img> in any page) the top of every letter was the top edge of
+  // the picture and read as sliced. The frame now starts lower by this much and
+  // everything inside it keeps its exact spacing.
+  const top = 40;
+  const frameY = 210 + top;
+  const h = 500 + top;
 
   // Portrait slot. The container has no edge: a black disc whose rim fades into
   // the same mosaic field the page is built from. Measured on the artwork itself,
@@ -318,7 +324,7 @@ function hero(p) {
     at: String((commits[repo.name] || {}).at || ''),
   })).sort((a, b) => b.at.localeCompare(a.at));
   const rowH = 22;
-  const gy0 = 348;
+  const gy0 = 348 + top;
   const COL = 324;
   const laneX = [COL + 8, COL + 32, COL + 56];
   const spans = new Map();
@@ -354,8 +360,8 @@ function hero(p) {
   });
 
   const body = [
-    wordmark(p, 0, pitch, gap),
-    rule(0, markH + 22, w, p),
+    wordmark(p, top, pitch, gap),
+    rule(0, top + markH + 22, w, p),
 
     ...tiles,
     `<defs>${grad('rimFill', '#000000')}${grad('rimMask', '#FFFFFF')}<mask id="rimCut" maskUnits="userSpaceOnUse" x="${cx - discR}" y="${cy - discR}" width="${discR * 2}" height="${discR * 2}"><rect x="${cx - discR}" y="${cy - discR}" width="${discR * 2}" height="${discR * 2}" fill="url(#rimMask)"/></mask></defs>`,
