@@ -1,0 +1,49 @@
+name: gitskin
+
+on:
+  schedule:
+    - cron: '17 3 * * *'      # daily, 03:17 UTC (08:47 IST)
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - '.gitskin/**'
+      - '.github/workflows/gitskin.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gitskin
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      # no npm install: the generator is dependency-free (global fetch + fs only)
+      - name: Fetch GitHub data
+        run: node .gitskin/fetch.mjs --refresh
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # lifts the 60/hr anonymous limit
+
+      - name: Render SVG sections and README
+        run: node .gitskin/render.mjs --base ./out --out-dir out --md-out README.md
+
+      - name: Commit
+        run: |
+          git config user.name  'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md out .gitskin/data
+          if git diff --cached --quiet; then
+            echo "no change"
+          else
+            git commit -m "chore: refresh profile from public GitHub data"
+            git push
+          fi
