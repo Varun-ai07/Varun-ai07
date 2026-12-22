@@ -264,13 +264,13 @@
 <path d="M380,382 L380,509" stroke="#6E7681" stroke-width="1.3" fill="none"/>
 <path d="M380,509 C380,521 340,521 332,521" stroke="#6E7681" stroke-width="1.3" fill="none"/>
 <rect x="352" y="395" width="8" height="8" rx="1.5" fill="#3FB950"/>
-<text x="404" y="403" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" fill="#3FB950" font-weight="400" letter-spacing="0">117a8fd</text>
+<text x="404" y="403" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" fill="#3FB950" font-weight="400" letter-spacing="0">1da7ed0</text>
 <text x="460" y="403" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" fill="#E6EDF3" font-weight="400" letter-spacing="0">SkillLock</text>
-<text x="556" y="403" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#8B949E" font-weight="400" letter-spacing="0">Fix OpenCode plugin stdin hang found in real sandbox…</text>
+<text x="556" y="403" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#8B949E" font-weight="400" letter-spacing="0">README: all problems solved + connect-your-agent guide</text>
 <rect x="328" y="417" width="8" height="8" rx="1.5" fill="#3FB950"/>
-<text x="404" y="425" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" fill="#3FB950" font-weight="400" letter-spacing="0">d1044ee</text>
+<text x="404" y="425" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" fill="#3FB950" font-weight="400" letter-spacing="0">d51fba2</text>
 <text x="460" y="425" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" fill="#E6EDF3" font-weight="400" letter-spacing="0">COVENANT</text>
-<text x="556" y="425" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#8B949E" font-weight="400" letter-spacing="0">test(mcp): track the compiled brief-criteria test with…</text>
+<text x="556" y="425" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#8B949E" font-weight="400" letter-spacing="0">Merge pull request #13: commit to the brief's bytes…</text>
 <rect x="376" y="439" width="8" height="8" rx="1.5" fill="#3FB950"/>
 <text x="404" y="447" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" fill="#3FB950" font-weight="400" letter-spacing="0">fde7ca9</text>
 <text x="460" y="447" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" fill="#E6EDF3" font-weight="400" letter-spacing="0">WARDEN</text>
