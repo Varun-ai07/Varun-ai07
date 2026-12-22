@@ -20,7 +20,9 @@
     "activeDays": 57,
     "streakCurrent": 2,
     "streakLongest": 5,
-    "languagesComplete": true
+    "languagesComplete": true,
+    "prs": 14,
+    "issues": 0
   },
   "repos": [
     {

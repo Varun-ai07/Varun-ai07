@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="203" height="76" viewBox="0 0 203 76" fill="none" role="img">
+<style>
+  .in{animation:in .7s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+  .blink{animation:blink 2.4s ease-in-out infinite}
+  @keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect width="203" height="76" fill="#0D1117"/>
+<rect x="0.5" y="0.5" width="202" height="75" rx="14" fill="#161B22" stroke="#30363D"/>
+<rect x="16" y="23" width="5" height="5" rx="1" fill="#3FB950"/><rect x="24" y="23" width="5" height="5" rx="1" fill="#3FB950"/><rect x="16" y="31" width="5" height="5" rx="1" fill="#3FB950"/><rect x="24" y="31" width="5" height="5" rx="1" fill="#3FB950"/>
+<text x="36" y="35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#E6EDF3" font-weight="600" letter-spacing="0">LinkedIn</text>
+<path d="M167 51 L181 37" stroke="#3FB950" stroke-width="1.4" fill="none"/>
+<path d="M174 37 L181 37 L181 44" stroke="#3FB950" stroke-width="1.4" fill="none"/>
+</svg>
