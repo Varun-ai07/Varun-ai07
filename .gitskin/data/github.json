@@ -1,0 +1,2500 @@
+{
+  "fetchedAt": "2026-12-21T21:09:55.797Z",
+  "user": "Varun-ai07",
+  "profile": {
+    "login": "Varun-ai07",
+    "name": "VARUN P",
+    "bio": "B.Tech Artificial Intelligence and Data Science in Anna University Regional Campus Coimbatore",
+    "location": null,
+    "blog": "https://github.com/Varun-ai07",
+    "followers": 6,
+    "following": 0,
+    "publicRepos": 19,
+    "createdAt": "2023-01-21T18:52:38Z",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/123266928?v=4"
+  },
+  "totals": {
+    "stars": 11,
+    "forks": 1,
+    "contributions": 494,
+    "activeDays": 56,
+    "streakCurrent": 1,
+    "streakLongest": 5,
+    "languagesComplete": true
+  },
+  "repos": [
+    {
+      "name": "QuantaBO",
+      "description": "Quantum circuit optimization with graph neural networks and Bayesian optimization: searches smaller equivalent circuits, then verifies fidelity in Qiskit. PennyLane, NetworkX.",
+      "language": "Jupyter Notebook",
+      "branch": "main",
+      "stars": 3,
+      "forks": 0,
+      "topics": [
+        "bayesian-optimization",
+        "circuit-optimization",
+        "graph-neural-networks",
+        "jupyter-notebook",
+        "machine-learning",
+        "pennylane",
+        "python",
+        "qiskit",
+        "quantum-computing"
+      ],
+      "size": 1201,
+      "pushedAt": "2026-02-02T17:16:59Z",
+      "url": "https://github.com/Varun-ai07/QuantaBO",
+      "homepage": "",
+      "langs": [
+        {
+          "name": "Jupyter Notebook",
+          "bytes": 205870
+        },
+        {
+          "name": "Python",
+          "bytes": 45325
+        }
+      ]
+    },
+    {
+      "name": "RareLink",
+      "description": "RareLink connects rare disease patients with verified specialists and researchers worldwide. Patients control encrypted medical data, approve access requests, and discover clinical trials — all anonymously. Researchers find verified patient matches in real time. Built to eliminate the growing global diagnostic delay crisis in rare disease research.",
+      "language": "TypeScript",
+      "branch": "main",
+      "stars": 2,
+      "forks": 0,
+      "topics": [],
+      "size": 412429,
+      "pushedAt": "2026-04-13T08:54:47Z",
+      "url": "https://github.com/Varun-ai07/RareLink",
+      "homepage": "",
+      "langs": [
+        {
+          "name": "TypeScript",
+          "bytes": 1703161
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 984829
+        },
+        {
+          "name": "HTML",
+          "bytes": 763657
+        }
+      ]
+    },
+    {
+      "name": "COVENANT",
+      "description": "Escrow for AI agent work that pays only on a signed verdict: the client locks ETH, a verifier clones, builds and tests the deliverable, signs the score, and the contract releases the money. Solidity on Base Sepolia, MCP server, CLI, SDKs.",
+      "language": "TypeScript",
+      "branch": "main",
+      "stars": 2,
+      "forks": 0,
+      "topics": [
+        "agent-payments",
+        "agentic-ai",
+        "ai-agents",
+        "autonomous-agents",
+        "base-sepolia",
+        "eip-712",
+        "escrow",
+        "ethereum",
+        "hardhat",
+        "mcp",
+        "model-context-protocol",
+        "smart-contracts",
+        "solidity",
+        "typescript",
+        "verifiable-computing",
+        "verification",
+        "web3"
+      ],
+      "size": 35407,
+      "pushedAt": "2026-12-21T15:23:13Z",
+      "url": "https://github.com/Varun-ai07/COVENANT",
+      "homepage": "",
+      "langs": [
+        {
+          "name": "TypeScript",
+          "bytes": 1712336
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 1032867
+        },
+        {
+          "name": "Solidity",
+          "bytes": 412546
+        }
+      ]
+    },
+    {
+      "name": "WARDEN",
+      "description": "WARDEN is a policy engine for recurring commitments. You write spending rules in plain English, and an AI agent analyzes your subscriptions, recommends actions (renew, downgrade, cancel), and completes transactions through Prava — all with your approval at every step.",
+      "language": "TypeScript",
+      "branch": "main",
+      "stars": 2,
+      "forks": 1,
+      "topics": [],
+      "size": 4656,
+      "pushedAt": "2026-08-08T11:04:21Z",
+      "url": "https://github.com/Varun-ai07/WARDEN",
+      "homepage": "https://warden-api-ten.vercel.app",
+      "langs": [
+        {
+          "name": "TypeScript",
+          "bytes": 256780
+        },
+        {
+          "name": "HTML",
+          "bytes": 234990
+        },
+        {
+          "name": "CSS",
+          "bytes": 35906
+        }
+      ]
+    },
+    {
+      "name": "brain-tumor-ai",
+      "description": "Built an AI system for automated brain tumor detection and classification from MRI scans. Uses hybrid CNN-Vision Transformer architecture achieving 94% accuracy across 4 tumor types. Includes Grad-CAM visualization for explainable AI, trained on ~20,000 medical images with clinical-grade metrics.",
+      "language": "Jupyter Notebook",
+      "branch": "main",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "size": 2347,
+      "pushedAt": "2026-01-31T16:15:44Z",
+      "url": "https://github.com/Varun-ai07/brain-tumor-ai",
+      "homepage": "",
+      "langs": [
+        {
+          "name": "Jupyter Notebook",
+          "bytes": 3234805
+        },
+        {
+          "name": "Python",
+          "bytes": 49547
+        }
+      ]
+    },
+    {
+      "name": "WeatherGuard-ai",
+      "description": "An AI-powered weather monitoring and disaster response system that analyzes real-time weather data and generates coordinated emergency response plans with human oversight.",
+      "language": "Jupyter Notebook",
+      "branch": "main",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "size": 576,
+      "pushedAt": "2026-01-07T10:25:43Z",
+      "url": "https://github.com/Varun-ai07/WeatherGuard-ai",
+      "homepage": "",
+      "langs": [
+        {
+          "name": "Jupyter Notebook",
+          "bytes": 127127
+        },
+        {
+          "name": "Python",
+          "bytes": 19423
+        }
+      ]
+    },
+    {
+      "name": "Proof-Of-Consent",
+      "description": "🏥 AI-explained, blockchain-verified medical consent platform. Patients understand before they consent.",
+      "language": "HTML",
+      "branch": "main",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "size": 178226,
+      "pushedAt": "2026-08-15T01:30:37Z",
+      "url": "https://github.com/Varun-ai07/Proof-Of-Consent",
+      "homepage": "https://proof-of-consent-ipxc.vercel.app/",
+      "langs": [
+        {
+          "name": "HTML",
+          "bytes": 813226
+        },
+        {
+          "name": "CSS",
+          "bytes": 337384
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 139190
+        }
+      ]
+    },
+    {
+      "name": "Varun-ai07.github.io",
+      "description": "AI Architect, Quantum Computing & Web3 innovator, B.Tech @ Anna University. Building agentic AI, blockchain, and cybersecurity solutions for healthcare, finance, and security. Explore my flagship projects and connect to collaborate on the future of intelligent technology.",
+      "language": "HTML",
+      "branch": "main",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "size": 49670,
+      "pushedAt": "2026-11-03T13:03:52Z",
+      "url": "https://github.com/Varun-ai07/Varun-ai07.github.io",
+      "homepage": "https://varun-ai07.github.io",
+      "langs": [
+        {
+          "name": "HTML",
+          "bytes": 1018433
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 6306
+        }
+      ]
+    },
+    {
+      "name": "portfolio",
+      "description": "portfolio-website-design",
+      "language": "TypeScript",
+      "branch": "main",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "size": 27162,
+      "pushedAt": "2026-03-12T21:52:04Z",
+      "url": "https://github.com/Varun-ai07/portfolio",
+      "homepage": "https://varun-ai07.github.io",
+      "langs": [
+        {
+          "name": "TypeScript",
+          "bytes": 369293
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 21991
+        },
+        {
+          "name": "CSS",
+          "bytes": 8588
+        }
+      ]
+    },
+    {
+      "name": "Hyperledger-ai",
+      "description": "Multi-agent reinforcement learning for supply chain optimization, with an immutable audit trail on Hyperledger Fabric: chaincode, simulation, enterprise dashboard.",
+      "language": "JavaScript",
+      "branch": "main",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "blockchain",
+        "enterprise",
+        "golang",
+        "hyperledger-fabric",
+        "logistics",
+        "marl",
+        "multi-agent-systems",
+        "nextjs",
+        "python",
+        "reinforcement-learning",
+        "supply-chain"
+      ],
+      "size": 12405,
+      "pushedAt": "2026-04-12T15:41:03Z",
+      "url": "https://github.com/Varun-ai07/Hyperledger-ai",
+      "homepage": "",
+      "langs": [
+        {
+          "name": "JavaScript",
+          "bytes": 1791466
+        },
+        {
+          "name": "Python",
+          "bytes": 173191
+        },
+        {
+          "name": "TypeScript",
+          "bytes": 82610
+        }
+      ]
+    },
+    {
+      "name": "Globe-Trotter",
+      "description": "",
+      "language": "JavaScript",
+      "branch": "main",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "size": 2619,
+      "pushedAt": "2026-02-06T06:41:29Z",
+      "url": "https://github.com/Varun-ai07/Globe-Trotter",
+      "homepage": "",
+      "langs": [
+        {
+          "name": "JavaScript",
+          "bytes": 173422
+        },
+        {
+          "name": "CSS",
+          "bytes": 23060
+        },
+        {
+          "name": "HTML",
+          "bytes": 625
+        }
+      ]
+    },
+    {
+      "name": "doc-crawl-ai-agent",
+      "description": "Agentic documentation intelligence: crawls a docs site, chunks and embeds it into ChromaDB, and answers questions grounded only in the crawled pages, with citations. Python, Ollama, Streamlit.",
+      "language": "Python",
+      "branch": "main",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "ai-agent",
+        "chromadb",
+        "documentation",
+        "llm",
+        "ollama",
+        "python",
+        "rag",
+        "retrieval-augmented-generation",
+        "streamlit",
+        "vector-database",
+        "web-crawler"
+      ],
+      "size": 1915,
+      "pushedAt": "2026-12-14T21:06:59Z",
+      "url": "https://github.com/Varun-ai07/doc-crawl-ai-agent",
+      "homepage": "",
+      "langs": [
+        {
+          "name": "Python",
+          "bytes": 18463
+        }
+      ]
+    },
+    {
+      "name": "keyhunt",
+      "description": "",
+      "language": "C++",
+      "branch": "main",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "size": 885,
+      "pushedAt": "2025-09-07T18:56:39Z",
+      "url": "https://github.com/Varun-ai07/keyhunt",
+      "homepage": "",
+      "langs": [
+        {
+          "name": "C++",
+          "bytes": 739281
+        },
+        {
+          "name": "C",
+          "bytes": 285535
+        },
+        {
+          "name": "Jupyter Notebook",
+          "bytes": 208652
+        }
+      ]
+    },
+    {
+      "name": "SkillLock",
+      "description": "Package-lock for AI agent skills: pin Claude Code, Codex & OpenCode skills by SHA-256 in a signed lockfile, audit permissions, and block silent changes. Rust CLI, no network.",
+      "language": "HTML",
+      "branch": "main",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "agent-security",
+        "agent-skills",
+        "ai-agents",
+        "ai-security",
+        "cargo",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "cryptography",
+        "developer-tools",
+        "ed25519",
+        "llm-security",
+        "lockfile",
+        "opencode",
+        "rust",
+        "security",
+        "security-tools",
+        "software-supply-chain",
+        "supply-chain-security"
+      ],
+      "size": 598,
+      "pushedAt": "2026-12-21T20:52:48Z",
+      "url": "https://github.com/Varun-ai07/SkillLock",
+      "homepage": "",
+      "langs": [
+        {
+          "name": "HTML",
+          "bytes": 355891
+        },
+        {
+          "name": "Rust",
+          "bytes": 205187
+        },
+        {
+          "name": "Shell",
+          "bytes": 4397
+        }
+      ]
+    },
+    {
+      "name": "rag-based-qa",
+      "description": "Retrieval-augmented question answering over a single document or a whole document set: chunk, embed, retrieve, then answer grounded in the retrieved text. LangChain, FAISS, Chroma.",
+      "language": "Jupyter Notebook",
+      "branch": "main",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "chromadb",
+        "embeddings",
+        "faiss",
+        "jupyter-notebook",
+        "langchain",
+        "llm",
+        "python",
+        "question-answering",
+        "rag",
+        "retrieval-augmented-generation"
+      ],
+      "size": 558,
+      "pushedAt": "2026-12-14T21:07:03Z",
+      "url": "https://github.com/Varun-ai07/rag-based-qa",
+      "homepage": "",
+      "langs": [
+        {
+          "name": "Jupyter Notebook",
+          "bytes": 110717
+        }
+      ]
+    },
+    {
+      "name": "ClimateOS",
+      "description": "",
+      "language": "Python",
+      "branch": "main",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "size": 161,
+      "pushedAt": "2026-09-22T10:34:30Z",
+      "url": "https://github.com/Varun-ai07/ClimateOS",
+      "homepage": "",
+      "langs": [
+        {
+          "name": "Python",
+          "bytes": 229519
+        },
+        {
+          "name": "TypeScript",
+          "bytes": 188696
+        },
+        {
+          "name": "CSS",
+          "bytes": 3823
+        }
+      ]
+    },
+    {
+      "name": "voice-ai-agent",
+      "description": "Speech-to-speech voice assistant: speech recognition, LLM reasoning and text-to-speech in one loop, so you talk to the model and hear the answer. Python.",
+      "language": "Python",
+      "branch": "main",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "ai",
+        "conversational-ai",
+        "llm",
+        "python",
+        "speech-recognition",
+        "speech-to-text",
+        "text-to-speech",
+        "voice-assistant"
+      ],
+      "size": 59,
+      "pushedAt": "2026-12-14T21:07:07Z",
+      "url": "https://github.com/Varun-ai07/voice-ai-agent",
+      "homepage": "",
+      "langs": [
+        {
+          "name": "Python",
+          "bytes": 2990
+        }
+      ]
+    },
+    {
+      "name": "tele-ai-agent",
+      "description": "LLM Telegram assistant with per-user conversation state and live tool calls for weather and stock prices. Python, async Telegram bot.",
+      "language": "Python",
+      "branch": "main",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "ai-agent",
+        "async",
+        "chatbot",
+        "conversational-ai",
+        "llm",
+        "python",
+        "telegram-bot",
+        "tool-calling"
+      ],
+      "size": 51,
+      "pushedAt": "2026-12-14T21:07:05Z",
+      "url": "https://github.com/Varun-ai07/tele-ai-agent",
+      "homepage": "",
+      "langs": [
+        {
+          "name": "Python",
+          "bytes": 5568
+        }
+      ]
+    },
+    {
+      "name": "Varun-ai07",
+      "description": "",
+      "language": null,
+      "branch": "main",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "size": 19,
+      "pushedAt": "2026-02-01T04:46:51Z",
+      "url": "https://github.com/Varun-ai07/Varun-ai07",
+      "homepage": "",
+      "langs": []
+    }
+  ],
+  "languages": [
+    {
+      "name": "TypeScript",
+      "bytes": 4312876,
+      "pct": 22.875916939310564
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 4161141,
+      "pct": 22.0710996302142
+    },
+    {
+      "name": "Jupyter Notebook",
+      "bytes": 3887290,
+      "pct": 20.618567090501223
+    },
+    {
+      "name": "HTML",
+      "bytes": 3195376,
+      "pct": 16.94858743118662
+    },
+    {
+      "name": "Python",
+      "bytes": 785309,
+      "pct": 4.165355891449937
+    },
+    {
+      "name": "C++",
+      "bytes": 739281,
+      "pct": 3.9212188689891505
+    },
+    {
+      "name": "CSS",
+      "bytes": 596356,
+      "pct": 3.163130663218579
+    },
+    {
+      "name": "Solidity",
+      "bytes": 424403,
+      "pct": 2.251075100882618
+    },
+    {
+      "name": "Rust",
+      "bytes": 364067,
+      "pct": 1.9310470443258696
+    },
+    {
+      "name": "C",
+      "bytes": 288135,
+      "pct": 1.5282962754570846
+    },
+    {
+      "name": "Shell",
+      "bytes": 33131,
+      "pct": 0.17573007063414256
+    },
+    {
+      "name": "PLpgSQL",
+      "bytes": 26990,
+      "pct": 0.1431576048539286
+    },
+    {
+      "name": "Go",
+      "bytes": 23558,
+      "pct": 0.12495394053904593
+    },
+    {
+      "name": "Makefile",
+      "bytes": 9059,
+      "pct": 0.04804982372625932
+    },
+    {
+      "name": "Circom",
+      "bytes": 3764,
+      "pct": 0.019964624848839835
+    },
+    {
+      "name": "Dockerfile",
+      "bytes": 1560,
+      "pct": 0.008274392870401208
+    },
+    {
+      "name": "Ruby",
+      "bytes": 1051,
+      "pct": 0.005574606991533121
+    }
+  ],
+  "days": [
+    {
+      "date": "2025-12-21",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-12-22",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-12-23",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-12-24",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-12-25",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-12-26",
+      "count": 8,
+      "level": 1
+    },
+    {
+      "date": "2025-12-27",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-12-28",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-12-29",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-12-30",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-12-31",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-01",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-02",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-03",
+      "count": 21,
+      "level": 2
+    },
+    {
+      "date": "2026-01-04",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-05",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-06",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-07",
+      "count": 65,
+      "level": 4
+    },
+    {
+      "date": "2026-01-08",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-09",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-10",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-11",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-12",
+      "count": 3,
+      "level": 1
+    },
+    {
+      "date": "2026-01-13",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-14",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-15",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-16",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-17",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-18",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-19",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-20",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-21",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-22",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-23",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-24",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-25",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-26",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-27",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-28",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-29",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-01-30",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-01-31",
+      "count": 44,
+      "level": 3
+    },
+    {
+      "date": "2026-02-01",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-02-02",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-02-03",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-02-04",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-05",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-06",
+      "count": 11,
+      "level": 1
+    },
+    {
+      "date": "2026-02-07",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-08",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-09",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-10",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-11",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-12",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-13",
+      "count": 5,
+      "level": 1
+    },
+    {
+      "date": "2026-02-14",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-15",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-16",
+      "count": 4,
+      "level": 1
+    },
+    {
+      "date": "2026-02-17",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-02-18",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-19",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-20",
+      "count": 2,
+      "level": 1
+    },
+    {
+      "date": "2026-02-21",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-22",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-23",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-24",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-25",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-26",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-27",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-02-28",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-01",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-02",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-03",
+      "count": 4,
+      "level": 1
+    },
+    {
+      "date": "2026-03-04",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-05",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-06",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-07",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-08",
+      "count": 2,
+      "level": 1
+    },
+    {
+      "date": "2026-03-09",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-10",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-11",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-12",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-13",
+      "count": 5,
+      "level": 1
+    },
+    {
+      "date": "2026-03-14",
+      "count": 2,
+      "level": 1
+    },
+    {
+      "date": "2026-03-15",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-16",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-17",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-18",
+      "count": 3,
+      "level": 1
+    },
+    {
+      "date": "2026-03-19",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-20",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-21",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-22",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-03-23",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-24",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-25",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-26",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-27",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-28",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-29",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-30",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-03-31",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-01",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-02",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-03",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-04",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-05",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-06",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-07",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-08",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-09",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-10",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-11",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-12",
+      "count": 3,
+      "level": 1
+    },
+    {
+      "date": "2026-04-13",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-04-14",
+      "count": 2,
+      "level": 1
+    },
+    {
+      "date": "2026-04-15",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-16",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-04-17",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-18",
+      "count": 4,
+      "level": 1
+    },
+    {
+      "date": "2026-04-19",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-04-20",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-21",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-22",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-23",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-24",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-25",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-26",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-27",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-04-28",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-29",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-04-30",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-01",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-02",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-03",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-04",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-05",
+      "count": 8,
+      "level": 1
+    },
+    {
+      "date": "2026-05-06",
+      "count": 4,
+      "level": 1
+    },
+    {
+      "date": "2026-05-07",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-08",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-09",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-10",
+      "count": 6,
+      "level": 1
+    },
+    {
+      "date": "2026-05-11",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-12",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-13",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-05-14",
+      "count": 12,
+      "level": 1
+    },
+    {
+      "date": "2026-05-15",
+      "count": 9,
+      "level": 1
+    },
+    {
+      "date": "2026-05-16",
+      "count": 19,
+      "level": 2
+    },
+    {
+      "date": "2026-05-17",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-05-18",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-19",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-20",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-21",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-22",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-23",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-24",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-25",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-26",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-27",
+      "count": 17,
+      "level": 1
+    },
+    {
+      "date": "2026-05-28",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-05-29",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-30",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-05-31",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-01",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-02",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-03",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-04",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-05",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-06",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-07",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-08",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-09",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-10",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-11",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-12",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-13",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-14",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-15",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-16",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-17",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-18",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-19",
+      "count": 4,
+      "level": 1
+    },
+    {
+      "date": "2026-06-20",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-21",
+      "count": 6,
+      "level": 1
+    },
+    {
+      "date": "2026-06-22",
+      "count": 30,
+      "level": 2
+    },
+    {
+      "date": "2026-06-23",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-06-24",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-25",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-26",
+      "count": 16,
+      "level": 1
+    },
+    {
+      "date": "2026-06-27",
+      "count": 9,
+      "level": 1
+    },
+    {
+      "date": "2026-06-28",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-06-29",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-06-30",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-01",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-02",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-03",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-04",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-05",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-06",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-07",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-08",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-09",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-10",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-11",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-12",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-13",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-14",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-15",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-16",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-17",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-18",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-19",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-20",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-21",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-22",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-23",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-24",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-25",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-26",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-27",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-28",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-29",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-30",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-31",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-01",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-02",
+      "count": 14,
+      "level": 1
+    },
+    {
+      "date": "2026-08-03",
+      "count": 73,
+      "level": 4
+    },
+    {
+      "date": "2026-08-04",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-05",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-06",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-07",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-08",
+      "count": 4,
+      "level": 1
+    },
+    {
+      "date": "2026-08-09",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-10",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-08-11",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-12",
+      "count": 2,
+      "level": 1
+    },
+    {
+      "date": "2026-08-13",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-14",
+      "count": 2,
+      "level": 1
+    },
+    {
+      "date": "2026-08-15",
+      "count": 42,
+      "level": 3
+    },
+    {
+      "date": "2026-08-16",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-17",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-18",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-19",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-20",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-21",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-22",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-23",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-24",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-25",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-26",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-27",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-28",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-29",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-30",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-08-31",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-01",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-02",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-03",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-04",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-05",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-06",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-07",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-08",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-09",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-10",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-11",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-12",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-13",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-14",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-15",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-16",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-17",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-18",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-19",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-20",
+      "count": 2,
+      "level": 1
+    },
+    {
+      "date": "2026-09-21",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-22",
+      "count": 3,
+      "level": 1
+    },
+    {
+      "date": "2026-09-23",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-24",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-25",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-26",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-27",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-28",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-29",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-09-30",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-01",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-02",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-03",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-04",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-05",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-06",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-07",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-08",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-09",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-10",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-11",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-12",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-13",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-14",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-15",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-16",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-17",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-18",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-19",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-20",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-21",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-22",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-23",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-24",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-25",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-26",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-27",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-28",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-29",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-30",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-10-31",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-01",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-02",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-03",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-11-04",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-05",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-06",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-07",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-08",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-09",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-10",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-11",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-12",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-13",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-14",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-15",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-16",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-17",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-18",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-19",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-20",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-21",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-22",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-23",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-24",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-25",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-26",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-27",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-28",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-29",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-30",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-01",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-02",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-03",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-04",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-05",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-06",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-07",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-08",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-09",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-10",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-11",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-12",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-13",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-14",
+      "count": 6,
+      "level": 1
+    },
+    {
+      "date": "2026-12-15",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-16",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-17",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-18",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-19",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-20",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-21",
+      "count": 1,
+      "level": 1
+    }
+  ]
+}

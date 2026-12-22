@@ -1,142 +1,38 @@
 <div align="center">
 
-# 🚀 VARUN P | Building the Future with AI
+<picture><source media="(prefers-color-scheme: light)" srcset="./out/hero-light.svg"><img src="./out/hero-dark.svg" width="100%" alt="VARUN P — AI Architect, Quantum Computing Researcher, Web3 Developer"></picture>
 
-### *Where Quantum Mechanics Meets Neural Networks*
-
-[![LinkedIn](https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jp-varun/)
-[![Email](https://img.shields.io/badge/Reach_Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jp.vxrun@gmail.com)
-[![GitHub](https://img.shields.io/badge/Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Varun-ai07)
+<picture><source media="(prefers-color-scheme: light)" srcset="./out/stats-light.svg"><img src="./out/stats-dark.svg" width="100%" alt="Repositories, stars, contributions and longest streak as square stacks"></picture>
 
 </div>
 
----
+## ABOUT
 
-## <span style="font-size: 1.6em;">👨‍💻 The Story So Far</span>
+I build systems where AI, quantum computing and on-chain verification meet. B.Tech in AI and Data Science at Anna University, Coimbatore, and CTO at Corven Labs, where we build agent authorization and settlement infrastructure.
 
-<span style="font-size: 1.1em;">I'm not just building AI systems—I'm architecting the **next generation of intelligent platforms** that bridge quantum computing, blockchain, and deep learning. Currently pursuing B.Tech in AI & Data Science at Anna University, I've already shipped production-grade systems that are redefining healthcare consent, quantum optimization, and cybersecurity.</span>
-
-<span style="font-size: 1.1em;">**What drives me?** The intersection of impossibly hard problems and elegant solutions. Whether it's optimizing quantum circuits with graph neural networks or building AI agents that understand medical documentation, I thrive where innovation meets impact.</span>
-
----
-
-## 🎯 What I'm All About
-
-```python
-class VarunP:
-    def __init__(self):
-        self.role = "AI Architect & Quantum Computing Researcher"
-        self.current_focus = ["Agentic AI", "Quantum Optimization", "Medical AI"]
-        self.building = "Production-grade intelligent systems"
-        self.learning = "Always. Everything. Everywhere."
-    
-    def daily_mission(self):
-        return "Transform bleeding-edge research into real-world impact"
-```
-
-**💡 My Abilities:**
-- 🧠 **AI Engineering:** Building intelligent agents that think, reason, and act autonomously
-- ⚛️ **Quantum Computing:** Optimizing circuits where classical computers fear to tread
-- 🔗 **Web3 Innovation:** Crafting decentralized systems that put trust in code, not intermediaries
-- 🛡️ **AI Security:** Deploying multi-agent systems to automate threat intelligence
-- ⚡ **Rapid Prototyping:** From concept to production in record time
-
----
-
-## 📊 GitHub Activity
+Most of my work sits between two of those fields. COVENANT pays an AI agent only when a verifier signs the result. QuantaBO uses graph neural networks to search for smaller quantum circuits. WARDEN writes subscription policy in plain English and executes it with your approval at every step. brain-tumor-ai explains its own MRI classifications with Grad-CAM.
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=Varun-ai07&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866)
+<picture><source media="(prefers-color-scheme: light)" srcset="./out/about-light.svg"><img src="./out/about-dark.svg" width="100%" alt="What I work in: AI and machine learning, quantum computing, web3"></picture>
 
-![Streak Stats](https://github-readme-streak-stats-eight-chi.vercel.app/?user=Varun-ai07&theme=radical&hide_border=true&background=0D1117&stroke=F85D7F&ring=F8D866&fire=F85D7F&currStreakLabel=F85D7F)
-
-![Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Varun-ai07&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=F85D7F)
+<picture><source media="(prefers-color-scheme: light)" srcset="./out/grid-light.svg"><img src="./out/grid-dark.svg" width="100%" alt="Contribution grid for the last twelve months"></picture>
 
 </div>
 
----
-
-## 🏆 Recognition & Impact
-
-- ⭐ **120+ contributions** in the past year - because consistency beats intensity
-- 🚀 **Multiple starred repositories** - building things people actually want
-- 🔬 **Research in quantum computing & medical AI** - pushing the boundaries
-- 🏗️ **Production-grade systems deployed** - from lab to real-world impact
-- 🎓 **Academic excellence & thought leadership** - recognized for innovation
-
----
-
-## 🎯 Current Mission
-
-```
-🔭 Building: Next-gen agentic AI systems with autonomous reasoning
-🌱 Learning: Advanced quantum algorithms & LLM optimization techniques
-👯 Collaborating: Open to research partnerships in AI, quantum, and Web3
-💼 Seeking: Opportunities in AI Research, Architecture, and Quantum Computing
-⚡ Fun fact: I optimize quantum circuits for fun
-```
-
----
-
-## 💬 Let's Build Something Incredible
-
-Whether you're:
-- 🔬 A researcher exploring quantum-AI intersections
-- 🏢 A company building cutting-edge AI products
-- 💡 A fellow developer passionate about open source
-- 🎓 An academic institution pushing the boundaries
-
-**I'm always excited to connect with people who think big and build bigger.**
+## SELECTED WORK
 
 <div align="center">
 
----
+<p><a href="https://github.com/Varun-ai07/COVENANT"><picture><source media="(prefers-color-scheme: light)" srcset="./out/project-1-light.svg"><img src="./out/project-1-dark.svg" width="46%" alt="COVENANT"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Varun-ai07/QuantaBO"><picture><source media="(prefers-color-scheme: light)" srcset="./out/project-2-light.svg"><img src="./out/project-2-dark.svg" width="46%" alt="QuantaBO"></picture></a></p>
+<p><a href="https://github.com/Varun-ai07/WARDEN"><picture><source media="(prefers-color-scheme: light)" srcset="./out/project-3-light.svg"><img src="./out/project-3-dark.svg" width="46%" alt="WARDEN"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Varun-ai07/RareLink"><picture><source media="(prefers-color-scheme: light)" srcset="./out/project-4-light.svg"><img src="./out/project-4-dark.svg" width="46%" alt="RareLink"></picture></a></p>
+<p><a href="https://github.com/Varun-ai07/SkillLock"><picture><source media="(prefers-color-scheme: light)" srcset="./out/project-5-light.svg"><img src="./out/project-5-dark.svg" width="46%" alt="SkillLock"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Varun-ai07/brain-tumor-ai"><picture><source media="(prefers-color-scheme: light)" srcset="./out/project-6-light.svg"><img src="./out/project-6-dark.svg" width="46%" alt="brain-tumor-ai"></picture></a></p>
+<p><a href="https://github.com/Varun-ai07/Proof-Of-Consent"><picture><source media="(prefers-color-scheme: light)" srcset="./out/project-7-light.svg"><img src="./out/project-7-dark.svg" width="46%" alt="Proof-Of-Consent"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Varun-ai07/doc-crawl-ai-agent"><picture><source media="(prefers-color-scheme: light)" srcset="./out/project-8-light.svg"><img src="./out/project-8-dark.svg" width="46%" alt="doc-crawl-ai-agent"></picture></a></p>
 
-# 🛠️ Tech Arsenal
+<picture><source media="(prefers-color-scheme: light)" srcset="./out/langs-light.svg"><img src="./out/langs-dark.svg" width="100%" alt="Languages by bytes"></picture>
 
-<div align="center">
+<picture><source media="(prefers-color-scheme: light)" srcset="./out/links-light.svg"><img src="./out/links-dark.svg" width="100%" alt="Portfolio, repositories, LinkedIn, email"></picture>
 
-### **Core AI/ML**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-
-### **Quantum & Advanced Computing**
-![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=qiskit&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
-
-### **Web3 & Blockchain**
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
-![Hardhat](https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge&logo=hardhat&logoColor=black)
-![Web3.js](https://img.shields.io/badge/Web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white)
-
-### **Full Stack Development**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-</div>
-
----
-
-# 📫 **Reach Out**
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/jp-varun/)
-[![Email](https://img.shields.io/badge/Email-Send_Message-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jp.vxrun@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Varun-ai07)
-
----
-
-### *"The future belongs to those who build it."*
-
-![Visitor Count](https://komarev.com/ghpvc/?username=Varun-ai07&color=F85D7F&style=for-the-badge&label=PROFILE+VIEWS)
+<picture><source media="(prefers-color-scheme: light)" srcset="./out/footer-light.svg"><img src="./out/footer-dark.svg" width="100%" alt="Generated from the public GitHub API"></picture>
 
 </div>

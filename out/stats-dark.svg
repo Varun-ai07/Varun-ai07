@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="168" viewBox="0 0 860 168" fill="none" role="img">
+<style>
+  .in{animation:in .7s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+  .blink{animation:blink 2.4s ease-in-out infinite}
+  @keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect width="860" height="168" fill="#0D1117"/>
+<rect x="0" y="0" width="860" height="1" fill="#30363D"/>
+<text x="0" y="24" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#6E7681" font-weight="400" letter-spacing="1.8">THE NUMBERS</text>
+<text x="0" y="54" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#8B949E" font-weight="400" letter-spacing="1.2">REPOSITORIES</text>
+<text x="0" y="68" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9" fill="#6E7681" font-weight="400" letter-spacing="0">public, non-fork</text>
+<rect x="260" y="46" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="274" y="46" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="288" y="46" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="302" y="46" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="316" y="46" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="330" y="46" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="344" y="46" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="358" y="46" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="372" y="46" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="386" y="46" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="400" y="46" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="414" y="46" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="428" y="46" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="442" y="46" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="456" y="46" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="470" y="46" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="484" y="46" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="498" y="46" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="512" y="46" width="11" height="11" rx="2" fill="#26A641"/>
+<text x="860" y="58" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="17" fill="#E6EDF3" font-weight="400" letter-spacing="0" text-anchor="end">19</text>
+<text x="0" y="84" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#8B949E" font-weight="400" letter-spacing="1.2">STARS EARNED</text>
+<text x="0" y="98" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9" fill="#6E7681" font-weight="400" letter-spacing="0">across all repos</text>
+<rect x="260" y="76" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="274" y="76" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="288" y="76" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="302" y="76" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="316" y="76" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="330" y="76" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="344" y="76" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="358" y="76" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="372" y="76" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="386" y="76" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="400" y="76" width="11" height="11" rx="2" fill="#26A641"/>
+<text x="860" y="88" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="17" fill="#E6EDF3" font-weight="400" letter-spacing="0" text-anchor="end">11</text>
+<text x="0" y="114" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#8B949E" font-weight="400" letter-spacing="1.2">CONTRIBUTIONS</text>
+<text x="0" y="128" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9" fill="#6E7681" font-weight="400" letter-spacing="0">last 12 months, one square = 25</text>
+<rect x="260" y="106" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="274" y="106" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="288" y="106" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="302" y="106" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="316" y="106" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="330" y="106" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="344" y="106" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="358" y="106" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="372" y="106" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="386" y="106" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="400" y="106" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="414" y="106" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="428" y="106" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="442" y="106" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="456" y="106" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="470" y="106" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="484" y="106" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="498" y="106" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="512" y="106" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="526" y="106" width="11" height="11" rx="2" fill="#26A641"/>
+<text x="860" y="118" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="17" fill="#E6EDF3" font-weight="400" letter-spacing="0" text-anchor="end">494</text>
+<text x="0" y="144" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#8B949E" font-weight="400" letter-spacing="1.2">LONGEST STREAK</text>
+<text x="0" y="158" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9" fill="#6E7681" font-weight="400" letter-spacing="0">days, current 1</text>
+<rect x="260" y="136" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="274" y="136" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="288" y="136" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="302" y="136" width="11" height="11" rx="2" fill="#26A641"/>
+<rect x="316" y="136" width="11" height="11" rx="2" fill="#26A641"/>
+<text x="860" y="148" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="17" fill="#E6EDF3" font-weight="400" letter-spacing="0" text-anchor="end">5</text>
+<rect x="0" y="167" width="860" height="1" fill="#30363D"/>
+</svg>
