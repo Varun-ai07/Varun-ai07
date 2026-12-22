@@ -181,24 +181,30 @@ const GLYPHS = {
 
 // The name is set in the same five-by-seven grid module as the contribution
 // squares, at the same weight, so it obeys the one rule the page rests on.
-function wordmark(p, y0, pitch, gap) {
+// `advance` is the column step between letters and `wordGap` the step the
+// space takes; both default to the old, roomier setting. Returns the drawn
+// tiles plus the width they actually cover, so the caller can centre the name.
+function wordmark(p, y0, pitch, gap, advance = 7, wordGap = 4) {
   const cell = pitch - gap;
   let col = 0;
+  let width = 0;
   const out = [];
   for (const ch of 'VARUN P') {
     if (ch === ' ') {
-      col += 4;
+      col += wordGap;
       continue;
     }
     GLYPHS[ch].forEach((row, r) => {
       for (let c = 0; c < row.length; c += 1) {
         if (row[c] !== '1') continue;
-        out.push(sq(col * pitch + c * pitch, y0 + r * pitch, cell, p.sq[4], { rx: 1.5 }));
+        const x = (col + c) * pitch;
+        width = Math.max(width, x + cell);
+        out.push(sq(x, y0 + r * pitch, cell, p.sq[4], { rx: 1.5 }));
       }
     });
-    col += 7;
+    col += advance;
   }
-  return out.join('\n');
+  return { svg: out.join('\n'), width };
 }
 
 function hero(p) {
@@ -214,6 +220,14 @@ function hero(p) {
   const top = 40;
   const frameY = 210 + top;
   const h = 500 + top;
+
+  // Horizontal air. The name used to run past the right edge: five letters at a
+  // two-column step plus a four-column word space need more columns than the
+  // frame has, so the P was clipped. The tiles keep the size the grid gives
+  // them; the letters step by one column and the word by three, and the result
+  // is centred, which puts the same air either side as there is above.
+  const mark = wordmark(p, top, pitch, gap, 6, 3);
+  const markX = (w - mark.width) / 2;
 
   // Portrait slot. The container has no edge: a black disc whose rim fades into
   // the same mosaic field the page is built from. Measured on the artwork itself,
@@ -360,7 +374,7 @@ function hero(p) {
   });
 
   const body = [
-    wordmark(p, top, pitch, gap),
+    `<g transform="translate(${markX.toFixed(2)} 0)">${mark.svg}</g>`,
     rule(0, top + markH + 22, w, p),
 
     ...tiles,
