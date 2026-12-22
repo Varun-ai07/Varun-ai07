@@ -66,6 +66,9 @@ const P = {
     rule: '#EAEEF2',
     accent: '#1A7F37',
     panel: '#000000',
+    card: '#F6F8FA',
+    cardLine: '#D8DEE4',
+    dim: '#D0D7DE',
     sq: ['#EBEDF0', '#9BE9A8', '#40C463', '#30A14E', '#216E39'],
   },
   dark: {
@@ -77,6 +80,9 @@ const P = {
     rule: '#21262D',
     accent: '#3FB950',
     panel: '#000000',
+    card: '#161B22',
+    cardLine: '#30363D',
+    dim: '#484F58',
     sq: ['#161B22', '#0E4429', '#006D32', '#26A641', '#39D353'],
   },
 };
@@ -402,47 +408,43 @@ function hero(p) {
   return svg(w, h, body, p);
 }
 
-// ---------- stats ----------
-// Square-stack bars: one square per unit, on a shared track, number on the right.
-function stats(p) {
+// ---------- about card ----------
+// His own two paragraphs, set as prose in the same card language as the rest of
+// the page: one header, two columns so the measure stays readable at 860 wide.
+const ABOUT_COPY = [
+  'I build systems where AI, quantum computing and on-chain verification meet. B.Tech in AI and Data Science at Anna University, Coimbatore, and CTO at Corven Labs, where we build agent authorization and settlement infrastructure.',
+  'Most of my work sits between two of those fields. COVENANT pays an AI agent only when a verifier signs the result. QuantaBO uses graph neural networks to search for smaller quantum circuits. WARDEN writes subscription policy in plain English and executes it with your approval at every step. brain-tumor-ai explains its own MRI classifications with Grad-CAM.',
+];
+
+function aboutCard(p) {
   const w = W;
-  const h = 168;
-  const rows = [
-    { label: 'REPOSITORIES', value: data.repos.length, unit: 1, note: 'public, non-fork' },
-    { label: 'STARS EARNED', value: data.totals.stars, unit: 1, note: 'across all repos' },
-    { label: 'CONTRIBUTIONS', value: data.totals.contributions, unit: 25, note: 'last 12 months, one square = 25' },
-    { label: 'LONGEST STREAK', value: data.totals.streakLongest, unit: 1, note: 'days, current ' + data.totals.streakCurrent },
-  ];
-  const trackX = 260;
-  const cell = 11;
-  const gap = 3;
-  const maxSquares = Math.floor((w - trackX - 72) / (cell + gap));
-
+  const size = 12.5;
+  const lh = 19;
+  const gap = 24;
+  const colW = (w - PAD * 2 - gap) / 2;
+  const cols = ABOUT_COPY.map((para) => wrap(para, colW, size));
+  const rows = Math.max(...cols.map((c) => c.length));
+  const top = 76;
+  const h = top + (rows - 1) * lh + 22;
   const body = [
-    rule(0, 0, w, p),
-    t(0, 24, 'THE NUMBERS', { size: 10, mono: true, fill: p.faint, ls: 1.8 }),
-    ...rows.flatMap((row, i) => {
-      const y = 46 + i * 30;
-      const count = Math.min(maxSquares, Math.max(row.value ? 1 : 0, Math.round(row.value / row.unit)));
-      return [
-        t(0, y + 8, row.label, { size: 10, mono: true, fill: p.muted, ls: 1.2 }),
-        t(0, y + 22, row.note, { size: 9, mono: true, fill: p.faint }),
-        ...Array.from({ length: count }, (_, k) => sq(trackX + k * (cell + gap), y, cell, p.sq[3])),
-        t(w, y + 12, String(row.value), { size: 17, mono: true, fill: p.ink, anchor: 'end' }),
-      ];
-    }),
-    rule(0, h - 1, w, p),
+    card(0, 0, w, h, p),
+    cardHead(PAD, 40, 'About', 'b.tech ai & data science · corven labs', p),
+    ...cols.map((lines, i) =>
+      lines
+        .map((line, li) => t(PAD + i * (colW + gap), top + li * lh, line, { size, fill: p.muted }))
+        .join('\n'),
+    ),
   ].join('\n');
-
   return svg(w, h, body, p);
 }
 
-// ---------- about strip ----------
-function aboutStrip(p) {
+// ---------- focus card ----------
+// The three fields, in the same card language as everything below it.
+function focusCard(p) {
   const w = W;
-  const h = 150;
+  const h = 186;
   const gap = 30;
-  const colW = (w - gap * 2) / 3;
+  const colW = (w - PAD * 2 - gap * 2) / 3;
   const cols = [
     {
       title: 'AI / MACHINE LEARNING',
@@ -474,196 +476,383 @@ function aboutStrip(p) {
   ];
 
   const body = [
-    rule(0, 0, w, p),
-    t(0, 24, 'WHAT I WORK IN', { size: 10, mono: true, fill: p.faint, ls: 1.8 }),
+    card(0, 0, w, h, p),
+    cardHead(PAD, 40, 'Focus', 'what I work in', p),
     ...cols.flatMap((c, i) => {
-      const x = i * (colW + gap);
+      const x = PAD + i * (colW + gap);
       return [
-        sq(x, 44, 8, p.accent),
-        t(x + 16, 52, c.title, { size: 10, mono: true, fill: p.ink, ls: 1.4 }),
-        t(x, 76, c.tech, { size: 10.5, mono: true, fill: p.accent }),
-        ...c.lines.map((line, j) => t(x, 102 + j * 17, line, { size: 11, fill: p.muted })),
+        sq(x, 68, 7, p.accent),
+        t(x + 13, 75, c.title, { size: 9.5, mono: true, fill: p.ink, ls: 1.2 }),
+        t(x, 96, c.tech, { size: 10.5, mono: true, fill: p.accent }),
+        ...c.lines.map((line, j) => t(x, 122 + j * 17, line, { size: 11, fill: p.muted })),
       ];
     }),
-    rule(0, h - 1, w, p),
   ].join('\n');
-
   return svg(w, h, body, p);
 }
 
-// ---------- contribution grid ----------
-function gridSection(p) {
+// ---------- cards ----------
+// Everything below the About strip is one card: a panel with a hairline border
+// and a generous radius, a header of a small tile glyph, a sans title and a
+// lowercase mono subtitle, and mono for every number and url. The green is
+// accent and data only.
+const CARD_R = 14;
+const PAD = 20;
+
+function card(x, y, w, h, p) {
+  return `<rect x="${x + 0.5}" y="${y + 0.5}" width="${w - 1}" height="${h - 1}" rx="${CARD_R}" fill="${p.card}" stroke="${p.cardLine}"/>`;
+}
+
+function glyph3(x, y, p) {
+  const s = 7;
+  const g = 2;
+  const lv = [[4, 3, 4], [3, 3, 3], [4, 3, 4]];
+  return lv
+    .map((row, b) => row.map((lvl, a) => sq(x + a * (s + g), y + b * (s + g), s, p.sq[lvl], { rx: 1.5 })).join(''))
+    .join('');
+}
+
+function glyph2(x, y, p, color) {
+  const s = 5;
+  const g = 3;
+  return [[0, 0], [1, 0], [0, 1], [1, 1]]
+    .map(([a, b]) => sq(x + a * (s + g), y + b * (s + g), s, color, { rx: 1 })).join('');
+}
+
+// Plain node has no text metrics; this is close enough to place a subtitle
+// beside a title, and the render check confirms the gap.
+const tw = (str, size, mono) => str.length * size * (mono ? 0.6 : 0.545);
+
+// Break a paragraph to a column width with the same measure the labels use.
+function wrap(text, maxW, size, mono) {
+  const words = clean(text).split(/\s+/).filter(Boolean);
+  const lines = [];
+  let line = '';
+  for (const word of words) {
+    const cand = line ? `${line} ${word}` : word;
+    if (!line || tw(cand, size, mono) <= maxW) {
+      line = cand;
+      continue;
+    }
+    lines.push(line);
+    line = word;
+  }
+  if (line) lines.push(line);
+  return lines;
+}
+
+function cardHead(x, y, title, sub, p) {
+  return [
+    glyph2(x, y - 10, p, p.accent),
+    t(x + 19, y, title, { size: 16, weight: 600, fill: p.ink }),
+    t(x + 19 + tw(title, 16) + 9, y, sub, { size: 10.5, mono: true, fill: p.faint }),
+  ].join('\n');
+}
+
+
+// Card fills differ per mode, so a fixed square ramp reads backwards in one of
+// them: the palette's darkest green is the strongest on white and the weakest
+// on near-black. Interpolating between the palette's own two greens keeps one
+// direction in both modes - strongest at the top, fading to the pale square -
+// and keeps every step visible against the panel.
+const rgbOf = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
+const hexOf = (v) => `#${v.map((n) => Math.max(0, Math.min(255, Math.round(n))).toString(16).padStart(2, '0')).join('')}`;
+const mix = (a, b, t) => hexOf(rgbOf(a).map((c, i) => c + (rgbOf(b)[i] - c) * t));
+const ramp = (p, t) => mix(p.sq[4], p.sq[1], t);
+
+const LANG_COLORS = {
+  TypeScript: '#3178C6', JavaScript: '#F1E05A', Python: '#3572A5', HTML: '#E34C26',
+  CSS: '#563D7C', 'Jupyter Notebook': '#DA5B0B', Solidity: '#AA6746', 'C++': '#F34B7D',
+  Java: '#B07219', C: '#8C959F', Shell: '#89E051', Dart: '#00B4AB', Go: '#00ADD8',
+  Rust: '#DEA584', Ruby: '#701516', PHP: '#4F5D95',
+};
+const langColor = (name, p) => LANG_COLORS[name] || p.faint;
+
+const MONTH = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const dayOf = (iso) => new Date(`${iso}T00:00:00`);
+const fmtDate = (iso) => {
+  const d = dayOf(iso);
+  return `${MONTH[d.getMonth()]} ${d.getDate()}, ${d.getFullYear()}`;
+};
+const fmtShort = (iso) => {
+  const d = dayOf(iso);
+  return `${MONTH[d.getMonth()]} ${d.getDate()}`;
+};
+
+// Streak runs straight off the contribution calendar, so the card and the grid
+// can never disagree.
+function streaks() {
+  let best = { len: 0, start: null, end: null };
+  let cur = { len: 0, start: null, end: null };
+  for (const d of data.days) {
+    if (d.count > 0) {
+      if (!cur.start) cur.start = d.date;
+      cur.len += 1;
+      cur.end = d.date;
+      if (cur.len > best.len) best = { ...cur };
+    } else {
+      cur = { len: 0, start: null, end: null };
+    }
+  }
+  return { best, cur };
+}
+
+// ---------- stats card ----------
+// Five columns on a log scale, each a three-wide stack of squares that darkens
+// toward the top. Numbers and labels in mono.
+function statsCard(p) {
+  const w = 420;
+  const h = 244;
+  const items = [
+    ['Contributions', data.totals.contributions],
+    ['PRs', data.totals.prs || 0],
+    ['Issues', data.totals.issues || 0],
+    ['Stars', data.totals.stars],
+    ['Repos', data.repos.length],
+  ];
+  const maxV = Math.max(1, ...items.map((i) => i[1]));
+  const cell = 11;
+  const gap = 3;
+  const pitch = cell + gap;
+  const rowsMax = 8;
+  const barW = 3 * pitch - gap;
+  const baseY = 186;
+  const colW = (w - PAD * 2) / items.length;
+
+  const body = [
+    card(0, 0, w, h, p),
+    cardHead(PAD, 40, 'Stats', 'last 12 months', p),
+    rule(PAD, baseY, w - PAD * 2, p),
+  ];
+
+  items.forEach(([label, value], i) => {
+    const cx = PAD + i * colW + colW / 2;
+    const rows = value <= 0 ? 0 : Math.max(1, Math.round((rowsMax * Math.log(1 + value)) / Math.log(1 + maxV)));
+    const x = cx - barW / 2;
+    body.push(t(cx, baseY - rows * pitch - 9, String(value), { size: 12, mono: true, weight: 600, fill: p.ink, anchor: 'middle' }));
+    for (let r = 0; r < rows; r += 1) {
+      const fromTop = rows - 1 - r;
+      const tint = ramp(p, (fromTop / Math.max(1, rows - 1)) * 0.8);
+      for (let c = 0; c < 3; c += 1) {
+        body.push(sq(x + c * pitch, baseY - (r + 1) * pitch + gap, cell, tint, { rx: 2 }));
+      }
+    }
+    body.push(t(cx, baseY + 18, label, { size: 9, mono: true, fill: p.muted, anchor: 'middle' }));
+  });
+
+  body.push(t(w - PAD, baseY + 36, 'log scale', { size: 9, mono: true, fill: p.faint, anchor: 'end' }));
+  return svg(w, h, body.join('\n'), p);
+}
+
+// ---------- languages card ----------
+// One square is one percent, so the matrix is the share, not a chart of it.
+// Whole percents by largest remainder, so a hundred squares fill exactly.
+function langsCard(p) {
+  const w = 420;
+  const h = 244;
+  const cols = 10;
+  const rows = 10;
+  const cell = 11;
+  const gap = 2.5;
+  const pitch = cell + gap;
+  const top = data.languages.slice(0, 5);
+  const rest = data.languages.slice(5);
+  const restPct = rest.reduce((a, l) => a + l.pct, 0);
+  const items = [...top, { name: `${rest.length} more`, pct: restPct }];
+  const shades = [0, 0.2, 0.4, 0.6, 0.8].map((t) => ramp(p, t)).concat(mix(p.faint, p.card, 0.35));
+
+  const counts = items.map((it) => Math.floor(it.pct));
+  let left = 100 - counts.reduce((a, b) => a + b, 0);
+  const order = items.map((it, i) => [it.pct - Math.floor(it.pct), i]).sort((a, b) => b[0] - a[0]);
+  for (let i = 0; left > 0; i = (i + 1) % order.length, left -= 1) counts[order[i][1]] += 1;
+
+  const flat = [];
+  items.forEach((it, i) => { for (let n = 0; n < counts[i]; n += 1) flat.push(i); });
+
+  const mx = PAD;
+  const my = 60;
+  const cells = [];
+  for (let c = 0; c < cols; c += 1) {
+    for (let r = 0; r < rows; r += 1) {
+      cells.push(sq(mx + c * pitch, my + r * pitch, cell, shades[flat[r * cols + c]], { rx: 2 }));
+    }
+  }
+
+  const lx = mx + cols * pitch + 22;
+  const legend = items.flatMap((it, i) => {
+    const y = 64 + i * 22;
+    return [
+      sq(lx, y, 8, shades[i], { rx: 2 }),
+      t(lx + 14, y + 8, it.name, { size: 10.5, mono: true, fill: i === items.length - 1 ? p.faint : p.ink }),
+      t(w - PAD, y + 8, `${it.pct.toFixed(0)}%`, { size: 10.5, mono: true, fill: p.faint, anchor: 'end' }),
+    ];
+  });
+
+  const body = [
+    card(0, 0, w, h, p),
+    cardHead(PAD, 40, 'Languages', 'by repository', p),
+    ...cells,
+    ...legend,
+    t(mx, 226, '1 square = 1%', { size: 9, mono: true, fill: p.faint }),
+  ].join('\n');
+  return svg(w, h, body, p);
+}
+
+// ---------- contributions card ----------
+// The calendar on the left, the numbers it adds up to on the right, divided by
+// one hairline.
+function contribCard(p) {
   const w = W;
-  const h = 212;
-  const cell = 14;
-  const gap = 2.1;
+  const h = 244;
+  const cell = 9;
+  const gap = 2;
+  const pitch = cell + gap;
   const days = data.days;
-  const start = new Date(days[0].date);
-  const pad = start.getDay();
+  const pad = dayOf(days[0].date).getDay();
   const cells = [];
   for (let i = 0; i < pad; i += 1) cells.push(null);
   cells.push(...days);
   const weeks = Math.ceil(cells.length / 7);
-  const gx = 0;
-  const gy = 62;
+  const gx = 52;
+  const gy = 76;
 
   const rects = [];
   for (let wI = 0; wI < weeks; wI += 1) {
     for (let d = 0; d < 7; d += 1) {
       const day = cells[wI * 7 + d];
       if (!day) continue;
-      const x = gx + wI * (cell + gap);
-      const y = gy + d * (cell + gap);
-      rects.push(sq(x, y, cell, p.sq[Math.min(4, day.level)], { rx: 2.5 }));
+      const lvl = Math.min(4, day.level);
+      rects.push(sq(gx + wI * pitch, gy + d * pitch, cell, lvl === 0 ? p.rule : p.sq[lvl], { rx: 2 }));
     }
   }
 
+  // One label per month, on the week that holds the 1st. The window starts mid
+  // December, so labelling its first column would crowd "Jan" a week later and
+  // leave a double-wide gap before "Feb".
   const months = [];
   cells.forEach((day, i) => {
     if (!day) return;
-    const wI = Math.floor(i / 7);
-    months.push([wI, new Date(`${day.date}T00:00:00`).toLocaleString('en-US', { month: 'short' }).toUpperCase()]);
+    const d = dayOf(day.date);
+    if (d.getDate() === 1) months.push([Math.floor(i / 7), MONTH[d.getMonth()]]);
   });
   const monthLabels = months
-    .filter(([wI], i) => i === 0 || wI - months[i - 1][0] >= 3)
-    .map(([wI, label]) => t(gx + wI * (cell + gap), gy - 12, label, { size: 9, mono: true, fill: p.faint, ls: 1.2 }))
+    .reduce((acc, [wI, label]) => {
+      const x = gx + wI * pitch;
+      // labels sit left-aligned on their week column; keep them from touching
+      if (acc.length && x - acc[acc.length - 1].x < 34) return acc;
+      acc.push({ x, label });
+      return acc;
+    }, [])
+    .map(({ x, label }) => t(x, gy - 12, label, { size: 9, mono: true, fill: p.faint }))
     .join('\n');
 
+  const weekday = [1, 3, 5]
+    .map((d) => t(gx - 10, gy + d * pitch + cell - 1, ['Mon', 'Wed', 'Fri'][[1, 3, 5].indexOf(d)], { size: 9, mono: true, fill: p.faint, anchor: 'end' }))
+    .join('\n');
+
+  const legendX = gx + weeks * pitch - 150;
   const legend = [0, 1, 2, 3, 4]
-    .map((l, i) => sq(w - 160 + i * 15, h - 30, 11, p.sq[l], { rx: 2.5 }))
-    .join('');
+    .map((l, i) => sq(legendX + 34 + i * 13, gy + 7 * pitch + 6, 9, l === 0 ? p.rule : p.sq[l], { rx: 2 }))
+    .join('\n');
+
+  const s = streaks();
+  const panelX = 700;
+  const right = [
+    t(panelX, 64, 'Total contributions', { size: 10, mono: true, fill: p.faint }),
+    t(panelX, 88, String(data.totals.contributions), { size: 21, mono: true, weight: 600, fill: p.ink }),
+    t(panelX, 104, `${fmtDate(days[0].date)} – Present`, { size: 9.5, mono: true, fill: p.faint }),
+    t(panelX, 130, 'Current streak', { size: 10, mono: true, fill: p.faint }),
+    t(panelX, 152, `${s.cur.len} day${s.cur.len === 1 ? '' : 's'}`, { size: 16, mono: true, weight: 600, fill: p.accent }),
+    t(panelX, 167, s.cur.end ? fmtDate(s.cur.end) : '—', { size: 9.5, mono: true, fill: p.faint }),
+    t(panelX, 192, 'Longest streak', { size: 10, mono: true, fill: p.faint }),
+    t(panelX, 214, `${s.best.len} days`, { size: 16, mono: true, weight: 600, fill: p.accent }),
+    t(panelX, 229, s.best.start ? `${fmtShort(s.best.start)} – ${fmtDate(s.best.end)}` : '—', { size: 9.5, mono: true, fill: p.faint }),
+  ];
 
   const body = [
-    rule(0, 0, w, p),
-    t(0, 24, 'CONTRIBUTION GRID · LAST 12 MONTHS', { size: 10, mono: true, fill: p.faint, ls: 1.8 }),
-    t(w, 24, `${data.totals.contributions} contributions · ${data.totals.activeDays} active days`, { size: 10, mono: true, fill: p.faint, anchor: 'end' }),
+    card(0, 0, w, h, p),
+    cardHead(PAD, 40, 'Contributions', 'last 12 months', p),
     monthLabels,
+    weekday,
     ...rects,
-    t(w - 200, h - 21, 'LESS', { size: 8, mono: true, fill: p.faint, ls: 1.2, anchor: 'end' }),
+    t(legendX, gy + 7 * pitch + 14, 'Less', { size: 9, mono: true, fill: p.faint }),
     legend,
-    t(w, h - 21, 'MORE', { size: 8, mono: true, fill: p.faint, ls: 1.2, anchor: 'end' }),
-    t(0, h - 21, `LONGEST ${data.totals.streakLongest} DAYS · CURRENT ${data.totals.streakCurrent} DAY`, { size: 9.5, mono: true, fill: p.muted, ls: 1.2 }),
-    rule(0, h - 1, w, p),
+    t(legendX + 34 + 5 * 13 + 4, gy + 7 * pitch + 14, 'More', { size: 9, mono: true, fill: p.faint }),
+    t(gx, 196, `${data.totals.contributions} contributions in the last year`, { size: 10.5, mono: true, fill: p.muted }),
+    `<rect x="${panelX - 24}.5" y="56" width="1" height="164" fill="${p.hair}"/>`,
+    ...right,
   ].join('\n');
-
   return svg(w, h, body, p);
 }
 
-// ---------- project cell ----------
+// ---------- projects ----------
+function projectsHead(p) {
+  const w = W;
+  const h = 64;
+  const n = 26;
+  const tiles = Array.from({ length: n }, (_, i) => {
+    const level = Math.min(4, Math.round((i / (n - 1)) * 4));
+    return sq(w - PAD - (n - i) * 9 + 2, 26, 7, p.sq[level], { rx: 1.5 });
+  }).join('\n');
+  const body = [
+    card(0, 0, w, h, p),
+    cardHead(PAD, 38, 'Projects', 'click a card to open it', p),
+    tiles,
+  ].join('\n');
+  return svg(w, h, body, p);
+}
+
 function projectCard(repo, index, p) {
   const w = 420;
-  const h = 152;
+  const h = 150;
+  const langs = repo.langs && repo.langs.length ? repo.langs : [{ name: repo.language || 'Code' }];
+  const extra = Math.max(0, langs.length - 1);
   const body = [
-    rule(0, 0, w, p),
-    sq(0, 22, 8, p.accent),
-    t(16, 30, String(index + 1).padStart(2, '0'), { size: 10, mono: true, fill: p.faint, ls: 1.4 }),
-    t(0, 62, repo.name, { size: 17, weight: 600, fill: p.ink }),
-    ...clamp(repo.description, 52, 3).map((line, i) => t(0, 82 + i * 16, line, { size: 11.5, fill: p.muted })),
-    t(0, h - 12, langsOf(repo), { size: 10, mono: true, fill: p.muted }),
-    repo.stars ? t(w, h - 12, `★ ${repo.stars}`, { size: 10, mono: true, fill: p.faint, anchor: 'end' }) : '',
+    card(0, 0, w, h, p),
+    `<path d="M18 21.5a2.5 2.5 0 0 1 2.5-2.5h5.5l4 4v8a2.5 2.5 0 0 1-2.5 2.5h-7a2.5 2.5 0 0 1-2.5-2.5z" fill="none" stroke="${p.muted}" stroke-width="1.1"/>`,
+    `<path d="M26 19v4h4" fill="none" stroke="${p.muted}" stroke-width="1.1"/>`,
+    `<path d="M21 26.5h5M21 29.2h3.4" fill="none" stroke="${p.rule}" stroke-width="1"/>`,
+    glyph3(w - PAD - 25, 21, p),
+    t(38, 31, repo.name, { size: 15, weight: 600, fill: p.ink }),
+    t(38, 47, repo.url.replace(/^https?:\/\//, ''), { size: 9.5, mono: true, fill: p.faint }),
+    ...clamp(repo.description, 52, 2).map((line, i) => t(18, 76 + i * 16, line, { size: 11.5, fill: p.muted })),
+    sq(18, 122, 8, langColor(repo.language, p), { rx: 2 }),
+    t(32, 130, repo.language || 'Code', { size: 10, mono: true, fill: p.muted }),
+    t(w - PAD, 130, `+ ${extra}`, { size: 10, mono: true, fill: p.faint, anchor: 'end' }),
   ].join('\n');
   return svg(w, h, body, p);
 }
 
-// ---------- languages ----------
-// A matrix, not a bar chart: the shares are laid out as blocks of squares that
-// tile the full grid, so each language's area is its share of the bytes. The
-// number beside it is the real percentage.
-function langs(p) {
-  const w = W;
-  const rowsN = 10;
-  const cell = 9;
-  const gap = 2;
-  const pitch = cell + gap;
-  const matrixW = 600;
-  const total = rowsN * 100;   // one hundred columns' worth of cells, in hundredths
-  const top = data.languages.slice(0, 6);
-  const rest = data.languages.slice(6);
-  const restPct = rest.reduce((a, l) => a + l.pct, 0);
-  const items = [...top, { name: `${rest.length} more`, pct: restPct }];
-  const shades = [4, 2, 3, 4, 2, 3, 1];
-
-  // column widths in whole cells by largest remainder, so the bands tile the matrix
-  const cols = Math.floor(matrixW / pitch) + 0; // 60 columns of squares
-  const exact = items.map((it) => (it.pct / 100) * cols);
-  const widths = exact.map((e) => Math.max(1, Math.floor(e)));
-  let left = cols - widths.reduce((a, b) => a + b, 0);
-  const byRemainder = exact.map((e, i) => [e - Math.floor(e), i]).sort((a, b) => b[0] - a[0]);
-  for (let i = 0; left > 0; i = (i + 1) % byRemainder.length, left -= 1) widths[byRemainder[i][1]] += 1;
-
-  const y0 = 44;
-  const blocks = [];
-  let col = 0;
-  items.forEach((it, i) => {
-    for (let c = 0; c < widths[i]; c += 1) {
-      for (let r = 0; r < rowsN; r += 1) {
-        blocks.push(sq((col + c) * pitch, y0 + r * pitch, cell, p.sq[shades[i]], { rx: 1.5 }));
-      }
-    }
-    col += widths[i];
-  });
-
-  const legendX = cols * pitch + 30;
-  const legend = items.flatMap((it, i) => {
-    const y = y0 + 4 + i * 15;
-    return [
-      sq(legendX, y, 8, p.sq[shades[i]], { rx: 1.5 }),
-      t(legendX + 14, y + 8, truncate(it.name, 16), { size: 10, mono: true, fill: i === 6 ? p.faint : p.ink }),
-      t(w, y + 8, `${it.pct.toFixed(1)}%`, { size: 10, mono: true, fill: p.faint, anchor: 'end' }),
-    ];
-  });
-
-  const h = y0 + rowsN * pitch + 18;
-  const body = [
-    rule(0, 0, w, p),
-    t(0, 24, 'LANGUAGES BY BYTES · AREA IS SHARE', { size: 10, mono: true, fill: p.faint, ls: 1.8 }),
-    t(w, 24, `${data.languages.length} languages across ${data.repos.length} repos`, { size: 10, mono: true, fill: p.faint, anchor: 'end' }),
-    ...blocks,
-    ...legend,
-    rule(0, h - 1, w, p),
-  ].join('\n');
-
-  return svg(w, h, body, p);
-}
-
-// ---------- links ----------
-function links(p) {
-  const w = W;
+// ---------- link cards ----------
+function linkCard(item, p) {
+  const w = 203;
   const h = 76;
-  const items = [
-    ['PORTFOLIO', 'varun-ai07.github.io'],
-    ['REPOSITORIES', `${data.repos.length} public`],
-    ['LINKEDIN', 'jp-varun'],
-    ['EMAIL', 'jp.vxrun@gmail.com'],
-  ];
-  const colW = w / items.length;
   const body = [
-    rule(0, 0, w, p),
-    ...items.flatMap(([label, value], i) => {
-      const x = i * colW;
-      return [
-        sq(x, 22, 7, p.accent),
-        t(x + 14, 29, label, { size: 9, mono: true, fill: p.faint, ls: 1.4 }),
-        t(x, 52, value, { size: 11.5, fill: p.ink }),
-      ];
-    }),
-    rule(0, h - 1, w, p),
+    card(0, 0, w, h, p),
+    glyph2(16, 23, p, p.accent),
+    t(36, 35, item.label, { size: 12, weight: 600, fill: p.ink }),
+    `<path d="M${w - 36} 51 L${w - 22} 37" stroke="${p.accent}" stroke-width="1.4" fill="none"/>`,
+    `<path d="M${w - 29} 37 L${w - 22} 37 L${w - 22} 44" stroke="${p.accent}" stroke-width="1.4" fill="none"/>`,
   ].join('\n');
   return svg(w, h, body, p);
 }
 
 // ---------- footer ----------
-function footer(p) {
+function footerCard(p) {
   const w = W;
-  const h = 74;
-  const run = Array.from({ length: 26 }, (_, i) => sq(300 + i * 13, 22, 10, p.sq[i % 5 === 4 ? 3 : 1 + (i % 3)], { rx: 2 })).join('\n');
+  const h = 150;
+  const n = 73;
+  const tiles = Array.from({ length: n }, (_, i) => {
+    const level = Math.min(4, Math.round((i / (n - 1)) * 4.4));
+    return sq(PAD + i * 11, 58, 9, p.sq[level], { rx: 2 });
+  }).join('\n');
   const body = [
-    rule(0, 0, w, p),
-    t(0, 30, 'git push origin main', { size: 11, mono: true, fill: p.muted }),
-    run,
-    t(w, 30, 'everything up-to-date', { size: 11, mono: true, fill: p.faint, anchor: 'end' }),
-    t(0, 54, 'VARUN P · generated from the public GitHub API', { size: 9, mono: true, fill: p.faint, ls: 1.2 }),
-    rule(0, h - 1, w, p),
+    card(0, 0, w, h, p),
+    t(PAD, 36, '$', { size: 11.5, mono: true, weight: 600, fill: p.accent }),
+    t(PAD + 14, 36, 'git push origin main', { size: 11.5, mono: true, fill: p.ink }),
+    tiles,
+    t(PAD, 118, 'Everything up-to-date', { size: 12, mono: true, weight: 600, fill: p.accent }),
+    t(w - PAD, 118, 'github.com/varun-ai07', { size: 10, mono: true, fill: p.faint, anchor: 'end' }),
   ].join('\n');
   return svg(w, h, body, p);
 }
@@ -675,12 +864,13 @@ await fs.mkdir(OUT, { recursive: true });
 
 const sections = [
   ['hero', (p) => hero(p), 'Profile hero'],
-  ['stats', (p) => stats(p), 'The numbers'],
-  ['about', (p) => aboutStrip(p), 'What I work in'],
-  ['grid', (p) => gridSection(p), 'Contribution grid'],
-  ['langs', (p) => langs(p), 'Languages'],
-  ['links', (p) => links(p), 'Links'],
-  ['footer', (p) => footer(p), 'Footer'],
+  ['about', (p) => aboutCard(p), 'About'],
+  ['focus', (p) => focusCard(p), 'What I work in'],
+  ['stats', (p) => statsCard(p), 'Stats'],
+  ['langs', (p) => langsCard(p), 'Languages'],
+  ['contrib', (p) => contribCard(p), 'Contributions'],
+  ['projects-head', (p) => projectsHead(p), 'Projects'],
+  ['footer', (p) => footerCard(p), 'Footer'],
 ];
 
 const written = [];
@@ -702,54 +892,106 @@ for (let i = 0; i < featured.length; i += 1) {
   }
 }
 
+const LINKS = [
+  { label: 'GitHub', href: 'https://github.com/Varun-ai07' },
+  { label: 'Website', href: 'https://varun-ai07.github.io' },
+  { label: 'X', href: 'https://x.com/VarunNebula' },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/jp-varun' },
+];
+
+for (let i = 0; i < LINKS.length; i += 1) {
+  for (const mode of ['dark', 'light']) {
+    p0 = P[mode];
+    const file = `link-${i + 1}-${mode}.svg`;
+    await fs.writeFile(path.join(OUT, file), linkCard(LINKS[i], P[mode]));
+    written.push({ name: `link-${i + 1}`, mode, file, label: LINKS[i].label });
+  }
+}
+
+// ---------- alt text ----------
+// Below the hero every block is an image, so the alt attributes are the only
+// text a screen reader gets. Each one describes its card and carries the real
+// numbers, rather than naming the file.
+const pctOf = (n) => `${Math.round(n)}%`;
+
+const altStats = () =>
+  `Stats for the last 12 months on a log scale: ${data.totals.contributions} contributions, ` +
+  `${data.totals.prs || 0} pull requests, ${data.totals.issues || 0} issues, ` +
+  `${data.totals.stars} stars across ${data.repos.length} repositories.`;
+
+const altLangs = () => {
+  const top = data.languages.slice(0, 5);
+  const rest = data.languages.slice(5);
+  const restPct = rest.reduce((a, l) => a + l.pct, 0);
+  const parts = top.map((l) => `${l.name} ${pctOf(l.pct)}`);
+  if (rest.length) parts.push(`${rest.length} more ${pctOf(restPct)}`);
+  return `Languages by repository, one square per percent: ${parts.join(', ')}.`;
+};
+
+const altContrib = () => {
+  const s = streaks();
+  const days = (n) => `${n} day${n === 1 ? '' : 's'}`;
+  const cur = s.cur.len ? `, current streak ${days(s.cur.len)} to ${fmtDate(s.cur.end)}` : ', no current streak';
+  const best = s.best.len
+    ? `, longest streak ${days(s.best.len)} from ${fmtDate(s.best.start)} to ${fmtDate(s.best.end)}`
+    : '';
+  return `Contribution calendar for the last 12 months: ${data.totals.contributions} contributions${cur}${best}.`;
+};
+
+const altProject = (r) => {
+  const langs = r.langs && r.langs.length ? r.langs : [{ name: r.language || 'Code' }];
+  const extra = Math.max(0, langs.length - 1);
+  // The card shows two lines, so the alt carries the first sentence rather than
+  // the whole description.
+  const full = clean(r.description || '');
+  const first = (full.match(/^[\s\S]*?[.!?](?=\s|$)/) || [full])[0].trim();
+  const desc = first.length > 200 ? `${first.slice(0, 197).trimEnd()}…` : first;
+  const said = desc ? `${/[.!?…]$/.test(desc) ? desc : `${desc}.`} ` : '';
+  return `${r.name} on GitHub. ${said}Written in ${r.language || 'Code'}` +
+    (extra ? `, with ${extra} more language${extra === 1 ? '' : 's'}` : '') + '.';
+};
+
 // ---------- markdown scaffold ----------
 function pic(name, alt, width = '100%') {
   return `<picture><source media="(prefers-color-scheme: light)" srcset="${BASE}/${name}-light.svg"><img src="${BASE}/${name}-dark.svg" width="${width}" alt="${esc(alt)}"></picture>`;
 }
 
+// Two cards on one line, four hard spaces holding the gutter open. Equal
+// percentages on equal-aspect images is what keeps the row on a shared grid.
+const pairRow = (a, b) => `<p>${a}&nbsp;&nbsp;&nbsp;${b}</p>`;
+
 const projectRows = [];
 for (let i = 0; i < featured.length; i += 2) {
   const pair = featured.slice(i, i + 2);
-  const imgs = pair.map((r, j) => `<a href="${r.url}">${pic(`project-${i + j + 1}`, r.name, '46%')}</a>`);
-  // eight hard spaces hold the gutter open; a plain space collapses to nothing
-  projectRows.push(`<p>${imgs.join('&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;')}</p>`);
+  const imgs = pair.map((r, j) => `<a href="${r.url}">${pic(`project-${i + j + 1}`, altProject(r), '48%')}</a>`);
+  projectRows.push(pairRow(imgs[0], imgs[1] || ''));
 }
 
-const ABOUT = `## ABOUT
-
-I build systems where AI, quantum computing and on-chain verification meet. B.Tech in AI and Data Science at Anna University, Coimbatore, and CTO at Corven Labs, where we build agent authorization and settlement infrastructure.
-
-Most of my work sits between two of those fields. COVENANT pays an AI agent only when a verifier signs the result. QuantaBO uses graph neural networks to search for smaller quantum circuits. WARDEN writes subscription policy in plain English and executes it with your approval at every step. brain-tumor-ai explains its own MRI classifications with Grad-CAM.`;
+const linkRow = `<p>${LINKS.map((l, i) => `<a href="${l.href}">${pic(`link-${i + 1}`, `${l.label}: ${l.href}`, '24%')}</a>`).join('&nbsp;&nbsp;')}</p>`;
 
 const md = `<div align="center">
 
 ${pic('hero', 'VARUN P — AI Architect, Quantum Computing Researcher, Web3 Developer')}
 
-${pic('stats', 'Repositories, stars, contributions and longest streak as square stacks')}
-
 </div>
-
-${ABOUT}
 
 <div align="center">
 
-${pic('about', 'What I work in: AI and machine learning, quantum computing, web3')}
+${pic('about', 'I build systems where AI, quantum computing and on-chain verification meet.')}
 
-${pic('grid', 'Contribution grid for the last twelve months')}
+${pic('focus', 'What I work in: AI and machine learning, quantum computing and web3, with the stack and a line on the work in each.')}
 
-</div>
+${pairRow(pic('stats', altStats(), '48%'), pic('langs', altLangs(), '48%'))}
 
-## SELECTED WORK
+${pic('contrib', altContrib())}
 
-<div align="center">
+${pic('projects-head', 'Projects: each card opens its repository.')}
 
 ${projectRows.join('\n')}
 
-${pic('langs', 'Languages by bytes')}
+${linkRow}
 
-${pic('links', 'Portfolio, repositories, LinkedIn, email')}
-
-${pic('footer', 'Generated from the public GitHub API')}
+${pic('footer', 'Shell prompt: git push origin main, everything up to date. github.com/varun-ai07')}
 
 </div>
 `;

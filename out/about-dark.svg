@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="150" viewBox="0 0 860 150" fill="none" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="212" viewBox="0 0 860 212" fill="none" role="img">
 <style>
   .in{animation:in .7s cubic-bezier(.2,.7,.2,1) both}
   @keyframes in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
@@ -6,26 +6,20 @@
   @keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
   @media (prefers-reduced-motion: reduce){*{animation:none!important}}
 </style>
-<rect width="860" height="150" fill="#0D1117"/>
-<rect x="0" y="0" width="860" height="1" fill="#30363D"/>
-<text x="0" y="24" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#6E7681" font-weight="400" letter-spacing="1.8">WHAT I WORK IN</text>
-<rect x="0" y="44" width="8" height="8" rx="2" fill="#3FB950"/>
-<text x="16" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#E6EDF3" font-weight="400" letter-spacing="1.4">AI / MACHINE LEARNING</text>
-<text x="0" y="76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" fill="#3FB950" font-weight="400" letter-spacing="0">PyTorch · TensorFlow · LLMs · RAG</text>
-<text x="0" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#8B949E" font-weight="400" letter-spacing="0">Retrieval over crawled docs with citations, and a</text>
-<text x="0" y="119" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#8B949E" font-weight="400" letter-spacing="0">CNN + Vision Transformer that explains its own MRI</text>
-<text x="0" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#8B949E" font-weight="400" letter-spacing="0">classifications with Grad-CAM.</text>
-<rect x="296.6666666666667" y="44" width="8" height="8" rx="2" fill="#3FB950"/>
-<text x="312.6666666666667" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#E6EDF3" font-weight="400" letter-spacing="1.4">QUANTUM COMPUTING</text>
-<text x="296.6666666666667" y="76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" fill="#3FB950" font-weight="400" letter-spacing="0">Qiskit · PennyLane · GNN optimisation</text>
-<text x="296.6666666666667" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#8B949E" font-weight="400" letter-spacing="0">Graph neural networks and Bayesian optimisation</text>
-<text x="296.6666666666667" y="119" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#8B949E" font-weight="400" letter-spacing="0">search for smaller equivalent circuits, with the</text>
-<text x="296.6666666666667" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#8B949E" font-weight="400" letter-spacing="0">fidelity checked in Qiskit.</text>
-<rect x="593.3333333333334" y="44" width="8" height="8" rx="2" fill="#3FB950"/>
-<text x="609.3333333333334" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#E6EDF3" font-weight="400" letter-spacing="1.4">WEB3 / ON-CHAIN</text>
-<text x="593.3333333333334" y="76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" fill="#3FB950" font-weight="400" letter-spacing="0">Solidity · Hardhat · EVM · Circom ZK</text>
-<text x="593.3333333333334" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#8B949E" font-weight="400" letter-spacing="0">Escrow that pays an agent only on a signed verdict,</text>
-<text x="593.3333333333334" y="119" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#8B949E" font-weight="400" letter-spacing="0">with Circom capability proofs and verifier</text>
-<text x="593.3333333333334" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#8B949E" font-weight="400" letter-spacing="0">contracts on Base Sepolia.</text>
-<rect x="0" y="149" width="860" height="1" fill="#30363D"/>
+<rect width="860" height="212" fill="#0D1117"/>
+<rect x="0.5" y="0.5" width="859" height="211" rx="14" fill="#161B22" stroke="#30363D"/>
+<rect x="20" y="30" width="5" height="5" rx="1" fill="#3FB950"/><rect x="28" y="30" width="5" height="5" rx="1" fill="#3FB950"/><rect x="20" y="38" width="5" height="5" rx="1" fill="#3FB950"/><rect x="28" y="38" width="5" height="5" rx="1" fill="#3FB950"/>
+<text x="39" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#E6EDF3" font-weight="600" letter-spacing="0">About</text>
+<text x="91.6" y="40" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" fill="#6E7681" font-weight="400" letter-spacing="0">b.tech ai &amp; data science · corven labs</text>
+<text x="20" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8B949E" font-weight="400" letter-spacing="0">I build systems where AI, quantum computing and on-chain</text>
+<text x="20" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8B949E" font-weight="400" letter-spacing="0">verification meet. B.Tech in AI and Data Science at Anna</text>
+<text x="20" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8B949E" font-weight="400" letter-spacing="0">University, Coimbatore, and CTO at Corven Labs, where we</text>
+<text x="20" y="133" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8B949E" font-weight="400" letter-spacing="0">build agent authorization and settlement infrastructure.</text>
+<text x="442" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8B949E" font-weight="400" letter-spacing="0">Most of my work sits between two of those fields. COVENANT</text>
+<text x="442" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8B949E" font-weight="400" letter-spacing="0">pays an AI agent only when a verifier signs the result.</text>
+<text x="442" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8B949E" font-weight="400" letter-spacing="0">QuantaBO uses graph neural networks to search for smaller</text>
+<text x="442" y="133" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8B949E" font-weight="400" letter-spacing="0">quantum circuits. WARDEN writes subscription policy in</text>
+<text x="442" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8B949E" font-weight="400" letter-spacing="0">plain English and executes it with your approval at every</text>
+<text x="442" y="171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8B949E" font-weight="400" letter-spacing="0">step. brain-tumor-ai explains its own MRI classifications</text>
+<text x="442" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8B949E" font-weight="400" letter-spacing="0">with Grad-CAM.</text>
 </svg>

@@ -158,6 +158,23 @@ async function build() {
     .sort((a, b) => a.date.localeCompare(b.date));
   const { best, current } = streaks(days);
 
+  // Authored PR and issue counts, for the stats card. The search API is the only
+  // endpoint that counts them; if it is unavailable the previous numbers stay
+  // rather than dropping to zero.
+  const prevTotals = (previous && previous.totals) || {};
+  let prs = typeof prevTotals.prs === 'number' ? prevTotals.prs : 0;
+  let issues = typeof prevTotals.issues === 'number' ? prevTotals.issues : 0;
+  try {
+    const authored = async (type) => {
+      const q = encodeURIComponent(`author:${USER} type:${type}`);
+      const res = await getJson(`https://api.github.com/search/issues?q=${q}&per_page=1`);
+      return res.total_count;
+    };
+    [prs, issues] = await Promise.all([authored('pr'), authored('issue')]);
+  } catch {
+    // keep the previous counts
+  }
+
   const data = {
     fetchedAt: new Date().toISOString(),
     user: USER,
@@ -180,6 +197,8 @@ async function build() {
       activeDays: days.filter((d) => d.count > 0).length,
       streakCurrent: current,
       streakLongest: best,
+      prs,
+      issues,
       languagesComplete,
     },
     repos,
