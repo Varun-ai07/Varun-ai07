@@ -13,9 +13,9 @@
   },
   "COVENANT": {
     "branch": "main",
-    "sha": "d5ba469",
-    "title": "Merge pull request #25 from Varun-ai07/fix/covenant-dead-code",
-    "at": "2026-12-23T09:40:37Z"
+    "sha": "1b35254",
+    "title": "Merge pull request #30 from Varun-ai07/fix/one-refusal-shape",
+    "at": "2026-12-24T08:49:42Z"
   },
   "WARDEN": {
     "branch": "main",
@@ -77,23 +77,23 @@
     "title": "Created using Colab",
     "at": "2025-09-07T18:56:38Z"
   },
+  "Varun-ai07": {
+    "branch": "main",
+    "sha": "eb88e8b",
+    "title": "chore: refresh profile from public GitHub data",
+    "at": "2026-12-23T09:54:41Z"
+  },
   "SkillLock": {
     "branch": "main",
-    "sha": "1da7ed0",
-    "title": "README: all problems solved + connect-your-agent guide",
-    "at": "2026-12-22T09:20:02Z"
+    "sha": "0c235c4",
+    "title": "Audit: grade LeaderboardCoup-style install payloads critical + close …",
+    "at": "2026-12-23T14:46:40Z"
   },
   "rag-based-qa": {
     "branch": "main",
     "sha": "8984bad",
     "title": "Created using Colab",
     "at": "2026-01-07T16:07:04Z"
-  },
-  "Varun-ai07": {
-    "branch": "main",
-    "sha": "d3eae83",
-    "title": "chore: refresh profile from public GitHub data",
-    "at": "2026-12-22T09:33:48Z"
   },
   "ClimateOS": {
     "branch": "main",
