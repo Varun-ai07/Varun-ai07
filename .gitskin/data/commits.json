@@ -13,9 +13,9 @@
   },
   "COVENANT": {
     "branch": "main",
-    "sha": "1b35254",
-    "title": "Merge pull request #30 from Varun-ai07/fix/one-refusal-shape",
-    "at": "2026-12-24T08:49:42Z"
+    "sha": "2fc1d36",
+    "title": "Merge pull request #36 from Varun-ai07/feat/g32-go-cgo-case",
+    "at": "2026-12-25T10:14:44Z"
   },
   "WARDEN": {
     "branch": "main",
@@ -79,9 +79,9 @@
   },
   "Varun-ai07": {
     "branch": "main",
-    "sha": "eb88e8b",
+    "sha": "fcdad36",
     "title": "chore: refresh profile from public GitHub data",
-    "at": "2026-12-23T09:54:41Z"
+    "at": "2026-12-24T10:16:11Z"
   },
   "SkillLock": {
     "branch": "main",

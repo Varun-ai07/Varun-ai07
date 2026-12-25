@@ -552,16 +552,16 @@
 <rect x="583" y="143" width="9" height="9" rx="1.5" fill="#0E4429"/>
 <rect x="624" y="48" width="8" height="8" rx="1.5" fill="#39D353"/>
 <text x="638" y="56" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#E6EDF3" font-weight="400" letter-spacing="0">TypeScript</text>
-<text x="860" y="56" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#6E7681" font-weight="400" letter-spacing="0" text-anchor="end">23.3%</text>
+<text x="860" y="56" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#6E7681" font-weight="400" letter-spacing="0" text-anchor="end">23.4%</text>
 <rect x="624" y="63" width="8" height="8" rx="1.5" fill="#006D32"/>
 <text x="638" y="71" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#E6EDF3" font-weight="400" letter-spacing="0">JavaScript</text>
 <text x="860" y="71" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#6E7681" font-weight="400" letter-spacing="0" text-anchor="end">22.2%</text>
 <rect x="624" y="78" width="8" height="8" rx="1.5" fill="#26A641"/>
 <text x="638" y="86" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#E6EDF3" font-weight="400" letter-spacing="0">Jupyter Notebook</text>
-<text x="860" y="86" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#6E7681" font-weight="400" letter-spacing="0" text-anchor="end">19.7%</text>
+<text x="860" y="86" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#6E7681" font-weight="400" letter-spacing="0" text-anchor="end">19.6%</text>
 <rect x="624" y="93" width="8" height="8" rx="1.5" fill="#39D353"/>
 <text x="638" y="101" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#E6EDF3" font-weight="400" letter-spacing="0">HTML</text>
-<text x="860" y="101" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#6E7681" font-weight="400" letter-spacing="0" text-anchor="end">17.2%</text>
+<text x="860" y="101" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#6E7681" font-weight="400" letter-spacing="0" text-anchor="end">17.1%</text>
 <rect x="624" y="108" width="8" height="8" rx="1.5" fill="#006D32"/>
 <text x="638" y="116" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#E6EDF3" font-weight="400" letter-spacing="0">Python</text>
 <text x="860" y="116" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#6E7681" font-weight="400" letter-spacing="0" text-anchor="end">4.0%</text>
@@ -570,6 +570,6 @@
 <text x="860" y="131" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#6E7681" font-weight="400" letter-spacing="0" text-anchor="end">3.7%</text>
 <rect x="624" y="138" width="8" height="8" rx="1.5" fill="#0E4429"/>
 <text x="638" y="146" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#6E7681" font-weight="400" letter-spacing="0">11 more</text>
-<text x="860" y="146" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#6E7681" font-weight="400" letter-spacing="0" text-anchor="end">9.8%</text>
+<text x="860" y="146" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#6E7681" font-weight="400" letter-spacing="0" text-anchor="end">10.0%</text>
 <rect x="0" y="171" width="860" height="1" fill="#30363D"/>
 </svg>
