@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T10:25:14.296Z",
+  "fetchedAt": "2026-12-26T09:52:04.047Z",
   "user": "Varun-ai07",
   "profile": {
     "login": "Varun-ai07",
@@ -16,10 +16,10 @@
   "totals": {
     "stars": 11,
     "forks": 1,
-    "contributions": 578,
-    "activeDays": 60,
-    "streakCurrent": 5,
-    "streakLongest": 5,
+    "contributions": 598,
+    "activeDays": 61,
+    "streakCurrent": 6,
+    "streakLongest": 6,
     "languagesComplete": true
   },
   "repos": [
@@ -109,18 +109,18 @@
         "verification",
         "web3"
       ],
-      "size": 37744,
-      "pushedAt": "2026-12-25T10:14:47Z",
+      "size": 36319,
+      "pushedAt": "2026-12-26T09:49:50Z",
       "url": "https://github.com/Varun-ai07/COVENANT",
       "homepage": "",
       "langs": [
         {
           "name": "TypeScript",
-          "bytes": 2048066
+          "bytes": 2100031
         },
         {
           "name": "JavaScript",
-          "bytes": 1247541
+          "bytes": 1301040
         },
         {
           "name": "Solidity",
@@ -410,8 +410,8 @@
       "stars": 0,
       "forks": 0,
       "topics": [],
-      "size": 820,
-      "pushedAt": "2026-12-24T10:16:12Z",
+      "size": 822,
+      "pushedAt": "2026-12-25T10:25:21Z",
       "url": "https://github.com/Varun-ai07/Varun-ai07",
       "homepage": "",
       "langs": [
@@ -586,88 +586,88 @@
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 4648606,
-      "pct": 23.41125390606744
+      "bytes": 4700571,
+      "pct": 23.47397496859614
     },
     {
       "name": "JavaScript",
-      "bytes": 4414295,
-      "pct": 22.231219651930914
+      "bytes": 4467794,
+      "pct": 22.311520136775727
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 3887290,
-      "pct": 19.57712337774311
+      "pct": 19.41256671916541
     },
     {
       "name": "HTML",
       "bytes": 3401185,
-      "pct": 17.12900719409388
+      "pct": 16.985028319658323
     },
     {
       "name": "Python",
       "bytes": 785309,
-      "pct": 3.9549637877935693
+      "pct": 3.9217201077514336
     },
     {
       "name": "C++",
       "bytes": 739281,
-      "pct": 3.7231581250231662
+      "pct": 3.69186290107281
+    },
+    {
+      "name": "Rust",
+      "bytes": 621273,
+      "pct": 3.102547935275231
     },
     {
       "name": "CSS",
       "bytes": 596356,
-      "pct": 3.003360950445521
-    },
-    {
-      "name": "Rust",
-      "bytes": 558419,
-      "pct": 2.8123030850479203
+      "pct": 2.97811602385585
     },
     {
       "name": "Solidity",
       "bytes": 429009,
-      "pct": 2.1605699917325936
+      "pct": 2.14240919396866
     },
     {
       "name": "C",
       "bytes": 290577,
-      "pct": 1.4634004099859954
+      "pct": 1.4510997120242963
     },
     {
       "name": "Shell",
       "bytes": 33131,
-      "pct": 0.16685394571231038
+      "pct": 0.16545144508710932
     },
     {
       "name": "Go",
       "bytes": 30406,
-      "pct": 0.15313033332312664
+      "pct": 0.15184318732663205
     },
     {
       "name": "PLpgSQL",
       "bytes": 26990,
-      "pct": 0.13592671500332792
+      "pct": 0.13478417502946125
     },
     {
       "name": "Makefile",
       "bytes": 9059,
-      "pct": 0.04562282738848268
+      "pct": 0.045239342037491276
     },
     {
       "name": "Circom",
       "bytes": 3764,
-      "pct": 0.01895621175518808
+      "pct": 0.01879687420566477
     },
     {
       "name": "Dockerfile",
       "bytes": 1560,
-      "pct": 0.007856453331055634
+      "pct": 0.007790415451869565
     },
     {
       "name": "Ruby",
       "bytes": 1051,
-      "pct": 0.0052930336223970965
+      "pct": 0.005248542717894175
     }
   ],
   "days": [
@@ -2518,7 +2518,12 @@
     },
     {
       "date": "2026-12-25",
-      "count": 7,
+      "count": 14,
+      "level": 1
+    },
+    {
+      "date": "2026-12-26",
+      "count": 13,
       "level": 1
     }
   ]

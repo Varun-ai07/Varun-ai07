@@ -13,9 +13,9 @@
   },
   "COVENANT": {
     "branch": "main",
-    "sha": "2fc1d36",
-    "title": "Merge pull request #36 from Varun-ai07/feat/g32-go-cgo-case",
-    "at": "2026-12-25T10:14:44Z"
+    "sha": "045f215",
+    "title": "Revert \"Merge pull request #53 from Varun-ai07/fix/corpus-install-flag\"",
+    "at": "2026-12-26T09:00:34Z"
   },
   "WARDEN": {
     "branch": "main",
@@ -79,9 +79,9 @@
   },
   "Varun-ai07": {
     "branch": "main",
-    "sha": "fcdad36",
+    "sha": "cc5b8ab",
     "title": "chore: refresh profile from public GitHub data",
-    "at": "2026-12-24T10:16:11Z"
+    "at": "2026-12-25T10:25:20Z"
   },
   "SkillLock": {
     "branch": "main",

@@ -70,14 +70,16 @@
 <rect x="540" y="106" width="11" height="11" rx="2" fill="#30A14E"/>
 <rect x="554" y="106" width="11" height="11" rx="2" fill="#30A14E"/>
 <rect x="568" y="106" width="11" height="11" rx="2" fill="#30A14E"/>
-<text x="860" y="118" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="17" fill="#1F2328" font-weight="400" letter-spacing="0" text-anchor="end">578</text>
+<rect x="582" y="106" width="11" height="11" rx="2" fill="#30A14E"/>
+<text x="860" y="118" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="17" fill="#1F2328" font-weight="400" letter-spacing="0" text-anchor="end">598</text>
 <text x="0" y="144" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#57606A" font-weight="400" letter-spacing="1.2">LONGEST STREAK</text>
-<text x="0" y="158" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9" fill="#8C959F" font-weight="400" letter-spacing="0">days, current 5</text>
+<text x="0" y="158" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9" fill="#8C959F" font-weight="400" letter-spacing="0">days, current 6</text>
 <rect x="260" y="136" width="11" height="11" rx="2" fill="#30A14E"/>
 <rect x="274" y="136" width="11" height="11" rx="2" fill="#30A14E"/>
 <rect x="288" y="136" width="11" height="11" rx="2" fill="#30A14E"/>
 <rect x="302" y="136" width="11" height="11" rx="2" fill="#30A14E"/>
 <rect x="316" y="136" width="11" height="11" rx="2" fill="#30A14E"/>
-<text x="860" y="148" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="17" fill="#1F2328" font-weight="400" letter-spacing="0" text-anchor="end">5</text>
+<rect x="330" y="136" width="11" height="11" rx="2" fill="#30A14E"/>
+<text x="860" y="148" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="17" fill="#1F2328" font-weight="400" letter-spacing="0" text-anchor="end">6</text>
 <rect x="0" y="167" width="860" height="1" fill="#D8DEE4"/>
 </svg>

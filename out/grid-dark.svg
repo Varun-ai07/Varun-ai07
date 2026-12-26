@@ -9,7 +9,7 @@
 <rect width="860" height="212" fill="#0D1117"/>
 <rect x="0" y="0" width="860" height="1" fill="#30363D"/>
 <text x="0" y="24" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#6E7681" font-weight="400" letter-spacing="1.8">CONTRIBUTION GRID · LAST 12 MONTHS</text>
-<text x="860" y="24" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#6E7681" font-weight="400" letter-spacing="0" text-anchor="end">578 contributions · 60 active days</text>
+<text x="860" y="24" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#6E7681" font-weight="400" letter-spacing="0" text-anchor="end">598 contributions · 61 active days</text>
 <text x="0" y="50" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9" fill="#6E7681" font-weight="400" letter-spacing="1.2">DEC</text>
 <rect x="0" y="62" width="14" height="14" rx="2.5" fill="#161B22"/>
 <rect x="0" y="78.1" width="14" height="14" rx="2.5" fill="#161B22"/>
@@ -381,9 +381,10 @@
 <rect x="837.2" y="110.30000000000001" width="14" height="14" rx="2.5" fill="#006D32"/>
 <rect x="837.2" y="126.4" width="14" height="14" rx="2.5" fill="#0E4429"/>
 <rect x="837.2" y="142.5" width="14" height="14" rx="2.5" fill="#0E4429"/>
+<rect x="837.2" y="158.60000000000002" width="14" height="14" rx="2.5" fill="#0E4429"/>
 <text x="660" y="191" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="8" fill="#6E7681" font-weight="400" letter-spacing="1.2" text-anchor="end">LESS</text>
 <rect x="700" y="182" width="11" height="11" rx="2.5" fill="#161B22"/><rect x="715" y="182" width="11" height="11" rx="2.5" fill="#0E4429"/><rect x="730" y="182" width="11" height="11" rx="2.5" fill="#006D32"/><rect x="745" y="182" width="11" height="11" rx="2.5" fill="#26A641"/><rect x="760" y="182" width="11" height="11" rx="2.5" fill="#39D353"/>
 <text x="860" y="191" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="8" fill="#6E7681" font-weight="400" letter-spacing="1.2" text-anchor="end">MORE</text>
-<text x="0" y="191" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" fill="#8B949E" font-weight="400" letter-spacing="1.2">LONGEST 5 DAYS · CURRENT 5 DAY</text>
+<text x="0" y="191" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" fill="#8B949E" font-weight="400" letter-spacing="1.2">LONGEST 6 DAYS · CURRENT 6 DAY</text>
 <rect x="0" y="211" width="860" height="1" fill="#30363D"/>
 </svg>
