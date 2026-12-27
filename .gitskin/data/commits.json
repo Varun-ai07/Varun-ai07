@@ -13,9 +13,9 @@
   },
   "COVENANT": {
     "branch": "main",
-    "sha": "045f215",
-    "title": "Revert \"Merge pull request #53 from Varun-ai07/fix/corpus-install-flag\"",
-    "at": "2026-12-26T09:00:34Z"
+    "sha": "c38c48c",
+    "title": "Merge pull request #72 from Varun-ai07/fix/secrets-skip-allowlist",
+    "at": "2026-12-27T10:05:49Z"
   },
   "WARDEN": {
     "branch": "main",
@@ -79,9 +79,9 @@
   },
   "Varun-ai07": {
     "branch": "main",
-    "sha": "cc5b8ab",
+    "sha": "6ba2e27",
     "title": "chore: refresh profile from public GitHub data",
-    "at": "2026-12-25T10:25:20Z"
+    "at": "2026-12-26T09:52:10Z"
   },
   "SkillLock": {
     "branch": "main",
