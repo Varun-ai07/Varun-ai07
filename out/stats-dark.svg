@@ -72,9 +72,10 @@
 <rect x="568" y="106" width="11" height="11" rx="2" fill="#26A641"/>
 <rect x="582" y="106" width="11" height="11" rx="2" fill="#26A641"/>
 <rect x="596" y="106" width="11" height="11" rx="2" fill="#26A641"/>
-<text x="860" y="118" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="17" fill="#E6EDF3" font-weight="400" letter-spacing="0" text-anchor="end">621</text>
+<rect x="610" y="106" width="11" height="11" rx="2" fill="#26A641"/>
+<text x="860" y="118" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="17" fill="#E6EDF3" font-weight="400" letter-spacing="0" text-anchor="end">648</text>
 <text x="0" y="144" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" fill="#8B949E" font-weight="400" letter-spacing="1.2">LONGEST STREAK</text>
-<text x="0" y="158" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9" fill="#6E7681" font-weight="400" letter-spacing="0">days, current 7</text>
+<text x="0" y="158" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9" fill="#6E7681" font-weight="400" letter-spacing="0">days, current 8</text>
 <rect x="260" y="136" width="11" height="11" rx="2" fill="#26A641"/>
 <rect x="274" y="136" width="11" height="11" rx="2" fill="#26A641"/>
 <rect x="288" y="136" width="11" height="11" rx="2" fill="#26A641"/>
@@ -82,6 +83,7 @@
 <rect x="316" y="136" width="11" height="11" rx="2" fill="#26A641"/>
 <rect x="330" y="136" width="11" height="11" rx="2" fill="#26A641"/>
 <rect x="344" y="136" width="11" height="11" rx="2" fill="#26A641"/>
-<text x="860" y="148" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="17" fill="#E6EDF3" font-weight="400" letter-spacing="0" text-anchor="end">7</text>
+<rect x="358" y="136" width="11" height="11" rx="2" fill="#26A641"/>
+<text x="860" y="148" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="17" fill="#E6EDF3" font-weight="400" letter-spacing="0" text-anchor="end">8</text>
 <rect x="0" y="167" width="860" height="1" fill="#30363D"/>
 </svg>

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T10:12:36.226Z",
+  "fetchedAt": "2026-12-28T11:21:28.977Z",
   "user": "Varun-ai07",
   "profile": {
     "login": "Varun-ai07",
@@ -16,10 +16,10 @@
   "totals": {
     "stars": 11,
     "forks": 1,
-    "contributions": 621,
-    "activeDays": 61,
-    "streakCurrent": 7,
-    "streakLongest": 7,
+    "contributions": 648,
+    "activeDays": 62,
+    "streakCurrent": 8,
+    "streakLongest": 8,
     "languagesComplete": true
   },
   "repos": [
@@ -109,22 +109,22 @@
         "verification",
         "web3"
       ],
-      "size": 57546,
-      "pushedAt": "2026-12-27T10:07:05Z",
+      "size": 56619,
+      "pushedAt": "2026-12-28T11:18:26Z",
       "url": "https://github.com/Varun-ai07/COVENANT",
       "homepage": "",
       "langs": [
         {
           "name": "TypeScript",
-          "bytes": 2112852
+          "bytes": 2149137
         },
         {
           "name": "JavaScript",
-          "bytes": 1313377
+          "bytes": 1345004
         },
         {
           "name": "Rust",
-          "bytes": 434696
+          "bytes": 525563
         }
       ]
     },
@@ -410,8 +410,8 @@
       "stars": 0,
       "forks": 0,
       "topics": [],
-      "size": 825,
-      "pushedAt": "2026-12-26T09:52:11Z",
+      "size": 829,
+      "pushedAt": "2026-12-27T10:12:42Z",
       "url": "https://github.com/Varun-ai07/Varun-ai07",
       "homepage": "",
       "langs": [
@@ -586,88 +586,88 @@
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 4713392,
-      "pct": 23.446278487682125
+      "bytes": 4749677,
+      "pct": 23.441625543969067
     },
     {
       "name": "JavaScript",
-      "bytes": 4480131,
-      "pct": 22.28594589359379
+      "bytes": 4511758,
+      "pct": 22.267396621076927
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 3887290,
-      "pct": 19.336919972364246
+      "pct": 19.18538809287779
     },
     {
       "name": "HTML",
       "bytes": 3401185,
-      "pct": 16.918841186586462
+      "pct": 16.78625834467574
     },
     {
       "name": "Python",
       "bytes": 785309,
-      "pct": 3.9064379777627583
+      "pct": 3.875825559150402
+    },
+    {
+      "name": "Rust",
+      "bytes": 765319,
+      "pct": 3.777166619895387
     },
     {
       "name": "C++",
       "bytes": 739281,
-      "pct": 3.6774764769516586
-    },
-    {
-      "name": "Rust",
-      "bytes": 674452,
-      "pct": 3.3549913562407254
+      "pct": 3.648658292715693
     },
     {
       "name": "CSS",
       "bytes": 596356,
-      "pct": 2.9665109233011306
+      "pct": 2.9432641509936817
     },
     {
       "name": "Solidity",
       "bytes": 429009,
-      "pct": 2.134060669624343
+      "pct": 2.117337312198835
     },
     {
       "name": "C",
       "bytes": 290577,
-      "pct": 1.445445077370015
+      "pct": 1.4341179885895188
     },
     {
       "name": "Shell",
       "bytes": 33131,
-      "pct": 0.1648067151162892
+      "pct": 0.16351522343461233
     },
     {
       "name": "Go",
       "bytes": 30406,
-      "pct": 0.15125148591427634
+      "pct": 0.15006621845862853
     },
     {
       "name": "PLpgSQL",
       "bytes": 26990,
-      "pct": 0.13425894905039526
+      "pct": 0.13320684194561547
     },
     {
       "name": "Makefile",
       "bytes": 9059,
-      "pct": 0.045063053703131926
+      "pct": 0.044709921496307176
     },
     {
       "name": "Circom",
       "bytes": 3764,
-      "pct": 0.018723626684908772
+      "pct": 0.018576900818202915
     },
     {
       "name": "Dockerfile",
       "bytes": 1560,
-      "pct": 0.007760057818400022
+      "pct": 0.007699246885333832
     },
     {
       "name": "Ruby",
       "bytes": 1051,
-      "pct": 0.005228090235345144
+      "pct": 0.005187120818260165
     }
   ],
   "days": [
@@ -844,7 +844,7 @@
     {
       "date": "2026-01-31",
       "count": 44,
-      "level": 3
+      "level": 4
     },
     {
       "date": "2026-02-01",
@@ -1359,7 +1359,7 @@
     {
       "date": "2026-05-14",
       "count": 12,
-      "level": 1
+      "level": 2
     },
     {
       "date": "2026-05-15",
@@ -1424,7 +1424,7 @@
     {
       "date": "2026-05-27",
       "count": 17,
-      "level": 1
+      "level": 2
     },
     {
       "date": "2026-05-28",
@@ -1554,7 +1554,7 @@
     {
       "date": "2026-06-22",
       "count": 30,
-      "level": 2
+      "level": 3
     },
     {
       "date": "2026-06-23",
@@ -1574,7 +1574,7 @@
     {
       "date": "2026-06-26",
       "count": 16,
-      "level": 1
+      "level": 2
     },
     {
       "date": "2026-06-27",
@@ -1759,7 +1759,7 @@
     {
       "date": "2026-08-02",
       "count": 14,
-      "level": 1
+      "level": 2
     },
     {
       "date": "2026-08-03",
@@ -1824,7 +1824,7 @@
     {
       "date": "2026-08-15",
       "count": 42,
-      "level": 3
+      "level": 4
     },
     {
       "date": "2026-08-16",
@@ -2469,12 +2469,12 @@
     {
       "date": "2026-12-22",
       "count": 39,
-      "level": 3
+      "level": 4
     },
     {
       "date": "2026-12-23",
       "count": 29,
-      "level": 2
+      "level": 3
     },
     {
       "date": "2026-12-24",
@@ -2484,17 +2484,22 @@
     {
       "date": "2026-12-25",
       "count": 14,
-      "level": 1
+      "level": 2
     },
     {
       "date": "2026-12-26",
       "count": 16,
-      "level": 1
+      "level": 2
     },
     {
       "date": "2026-12-27",
-      "count": 28,
-      "level": 2
+      "count": 47,
+      "level": 4
+    },
+    {
+      "date": "2026-12-28",
+      "count": 8,
+      "level": 1
     }
   ]
 }
