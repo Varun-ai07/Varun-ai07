@@ -13,9 +13,9 @@
   },
   "COVENANT": {
     "branch": "main",
-    "sha": "3b129f8",
-    "title": "Merge pull request #86 from Varun-ai07/fix/plan-make-file-field",
-    "at": "2026-12-28T09:55:30Z"
+    "sha": "19f97e5",
+    "title": "Merge pull request #97 from Varun-ai07/fix/collection-failure",
+    "at": "2026-12-29T10:25:01Z"
   },
   "WARDEN": {
     "branch": "main",
@@ -79,9 +79,9 @@
   },
   "Varun-ai07": {
     "branch": "main",
-    "sha": "91c11d3",
+    "sha": "cac71b5",
     "title": "chore: refresh profile from public GitHub data",
-    "at": "2026-12-27T10:12:41Z"
+    "at": "2026-12-28T11:21:35Z"
   },
   "SkillLock": {
     "branch": "main",
