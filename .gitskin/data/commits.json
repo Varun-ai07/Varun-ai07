@@ -13,9 +13,9 @@
   },
   "COVENANT": {
     "branch": "main",
-    "sha": "19f97e5",
-    "title": "Merge pull request #97 from Varun-ai07/fix/collection-failure",
-    "at": "2026-12-29T10:25:01Z"
+    "sha": "747796f",
+    "title": "Merge pull request #104: collection map keyed on plan families, wired…",
+    "at": "2026-12-30T10:15:28Z"
   },
   "WARDEN": {
     "branch": "main",
@@ -79,9 +79,9 @@
   },
   "Varun-ai07": {
     "branch": "main",
-    "sha": "cac71b5",
+    "sha": "564f7eb",
     "title": "chore: refresh profile from public GitHub data",
-    "at": "2026-12-28T11:21:35Z"
+    "at": "2026-12-29T10:53:48Z"
   },
   "SkillLock": {
     "branch": "main",
