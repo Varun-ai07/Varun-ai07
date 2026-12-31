@@ -13,9 +13,9 @@
   },
   "COVENANT": {
     "branch": "main",
-    "sha": "747796f",
-    "title": "Merge pull request #104: collection map keyed on plan families, wired…",
-    "at": "2026-12-30T10:15:28Z"
+    "sha": "e6ad6d2",
+    "title": "Merge pull request #122 from Varun-ai07/fix/protocol-refusal",
+    "at": "2026-12-31T10:24:35Z"
   },
   "WARDEN": {
     "branch": "main",
@@ -79,9 +79,9 @@
   },
   "Varun-ai07": {
     "branch": "main",
-    "sha": "564f7eb",
+    "sha": "8427566",
     "title": "chore: refresh profile from public GitHub data",
-    "at": "2026-12-29T10:53:48Z"
+    "at": "2026-12-30T10:40:27Z"
   },
   "SkillLock": {
     "branch": "main",
