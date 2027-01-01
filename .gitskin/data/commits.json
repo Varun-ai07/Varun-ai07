@@ -13,9 +13,9 @@
   },
   "COVENANT": {
     "branch": "main",
-    "sha": "e6ad6d2",
-    "title": "Merge pull request #122 from Varun-ai07/fix/protocol-refusal",
-    "at": "2026-12-31T10:24:35Z"
+    "sha": "597ed26",
+    "title": "Merge pull request #128 from Varun-ai07/chore/install-batch-4",
+    "at": "2027-01-01T06:32:59Z"
   },
   "WARDEN": {
     "branch": "main",
@@ -79,9 +79,9 @@
   },
   "Varun-ai07": {
     "branch": "main",
-    "sha": "8427566",
+    "sha": "5a3ab9d",
     "title": "chore: refresh profile from public GitHub data",
-    "at": "2026-12-30T10:40:27Z"
+    "at": "2026-12-31T10:47:25Z"
   },
   "SkillLock": {
     "branch": "main",
